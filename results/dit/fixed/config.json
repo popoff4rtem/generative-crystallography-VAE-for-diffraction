@@ -1,0 +1,85 @@
+{
+  "train": "results\\square\\compact\\latents_train.pt",
+  "val": "results\\square\\compact\\latents_val.pt",
+  "out": "results\\dit\\fixed",
+  "mode": "fixed",
+  "representation": "sample",
+  "standardize": false,
+  "steps": 1200,
+  "batch": 16,
+  "width": 128,
+  "depth": 3,
+  "heads": 4,
+  "patch": 4,
+  "lr": 0.0001,
+  "seed": 42,
+  "log_every": 50,
+  "classes": 30,
+  "train_sha256": "ef9cef58419b0f60bbf414ea33578257f5978639b3feedfccac7e79c7d107218",
+  "val_sha256": "afa68233b628509ac7f6b40ee6c1e2e6c6408b4b3c5056ba9b0bfa30da29d531",
+  "train_n": 1440,
+  "val_n": 180,
+  "optimizer": "AdamW, betas 0.9/0.95, weight_decay 1e-4, constant LR",
+  "timesteps": 700,
+  "betas": [
+    0.0001,
+    0.02
+  ],
+  "prediction": "epsilon",
+  "noise_formula_max_abs_error": 1.2651744957903333e-05,
+  "precision": "autocast FP16; schedule/loss/statistics FP32; formula cross-check FP64",
+  "center": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scale": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "train_channel_mean": [
+    0.007142979651689529,
+    -0.009682501666247845,
+    0.009087380021810532,
+    1.0859469512070064e-05
+  ],
+  "train_channel_std": [
+    0.9849509000778198,
+    0.9877534508705139,
+    0.987113356590271,
+    0.9878063201904297
+  ],
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "torch": "2.8.0+cu126",
+  "posterior_validation": {
+    "posterior_mu_channel_mean": [
+      0.008051225915551186,
+      -0.010843764990568161,
+      0.01023994479328394,
+      -0.0011381907388567924
+    ],
+    "posterior_mu_channel_std": [
+      0.17066189646720886,
+      0.16989010572433472,
+      0.17102789878845215,
+      0.1699991673231125
+    ],
+    "expected_posterior_variance_per_channel": [
+      0.9410604238510132,
+      0.9466656446456909,
+      0.945256233215332,
+      0.9470182061195374
+    ],
+    "fraction_of_sample_variance_from_resampling": [
+      0.969979465007782,
+      0.970413327217102,
+      0.969984233379364,
+      0.9703871607780457
+    ],
+    "oracle_expected_epsilon_mse_all_700_t": 0.3244906327076855,
+    "identity_covariance_reference_exact": 0.33005619049072266
+  }
+}

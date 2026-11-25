@@ -1,0 +1,10 @@
+# Python 3.11.8. Install the CUDA wheels using the command in results/REPORT.md.
+torch==2.8.0
+torchvision==0.23.0
+torchmetrics==1.9.0
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+einops==0.8.2

@@ -1,0 +1,16 @@
+{
+  "chosen": "repository",
+  "repository": [
+    0.08346874417944086,
+    0.6551825404167175,
+    -20.0,
+    -0.01467246891267136
+  ],
+  "paper": [
+    0.08346113982713885,
+    0.6164370179176331,
+    -20.0,
+    -0.014267866534932967
+  ],
+  "criterion": "Equal votes for SSIM, silhouette, fewer symmetric 5-NN components, smaller moment error. Tie: validation SSIM."
+}

@@ -1,0 +1,35 @@
+{
+  "n": 180,
+  "manifest_sha256": "f03a0c36f56ea8158191d8ff79047a0b7c6de5929f57e7f5e10d70d8aa50d60c",
+  "checkpoint_sha256": "73d9c5cef9fd3441687ccbc8fce933058653157cc39061d5c669efb1a73af1ab",
+  "estimator": "decode(mu(x,y),y), FP16 network, [0,1], per-image, 10000 image bootstrap draws",
+  "note": "The historical VAE may have seen these maps in training; this is a retrospective checkpoint measurement.",
+  "native_psnr": {
+    "mean": 21.459720251295302,
+    "ci95": [
+      20.915768876208197,
+      22.015475040806667
+    ]
+  },
+  "native_ssim": {
+    "mean": 0.8082370600766606,
+    "ci95": [
+      0.7947480135535201,
+      0.8207763794726796
+    ]
+  },
+  "square_psnr": {
+    "mean": 24.692751502990724,
+    "ci95": [
+      24.176286866929797,
+      25.217598836686875
+    ]
+  },
+  "square_ssim": {
+    "mean": 0.8310233881076177,
+    "ci95": [
+      0.8190384026037322,
+      0.842133719432685
+    ]
+  }
+}

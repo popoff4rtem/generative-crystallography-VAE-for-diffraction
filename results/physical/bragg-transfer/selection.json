@@ -1,0 +1,67 @@
+{
+  "candidates": [
+    {
+      "weight": 0.2,
+      "mse_probability_unclipped": 0.02128226882821225,
+      "mu_sha256": "67bda7b8f938a36adb654fe05e3c584519cc1684e19339f9d7e45789df7521b2",
+      "logvar_sha256": "8b34bc639e5aa317840e4c2044de7b834b4daea032031896c6f5f44ca2a33411",
+      "geometry": {
+        "compound_ids": [
+          0,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          17,
+          19,
+          20,
+          21,
+          23,
+          24,
+          26,
+          29
+        ],
+        "sample_counts": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "n_compounds": 18,
+        "n_distinct_property_vectors": 18,
+        "n_pairs": 153,
+        "latent_dimensions": 4096,
+        "rho": 0.8792435634540897,
+        "p_positive": 0.0001,
+        "seed": 42,
+        "exact": false,
+        "n_permutations": 9999
+      }
+    }
+  ],
+  "chosen": 0,
+  "rule": "highest val Spearman within 5% of best val MSE",
+  "stage2_mu_logvar_absmax_delta": [
+    0.0,
+    0.0
+  ]
+}

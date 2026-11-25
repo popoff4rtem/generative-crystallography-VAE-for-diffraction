@@ -1,0 +1,3 @@
+from,to,n_classes,n_reduced,mean_delta,median_delta,class_bootstrap_low,class_bootstrap_high
+sample,mean,30,15,4.052171244170479,-0.7205589826316441,-8.503972462259048,16.488272633256383
+sample-scaled,mean-scaled,30,19,-34.92087549550099,-19.2011907670381,-69.2610644617721,-1.3649602007526356

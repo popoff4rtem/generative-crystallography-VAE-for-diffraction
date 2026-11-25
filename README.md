@@ -1,5 +1,11 @@
 # Generative Crystallography: VAE for Diffraction
 
+## Square-latent cVAE and DiT experiments
+
+The research report compares both training stages, tests conditioning on interplanar spacing, and diagnoses the DiT noise-prediction plateau. The release includes the trained checkpoints, latent exports, and generated maps.
+
+[Research report (Russian)](results/REPORT.md) · [Reproduce the experiments](results/reproduce.md) · [Release downloads](https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/tag/square-cvae-research-v1)
+
 Official repository for the paper on **structuring and analyzing latent spaces of Variational Autoencoders (VAE)** for 2D neutron diffraction data.
 
 📂 **Dataset (Hugging Face):**  

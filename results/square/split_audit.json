@@ -1,0 +1,35 @@
+{
+  "full_rows": 3600,
+  "full_shape": [
+    250,
+    480
+  ],
+  "full_classes": 30,
+  "selected_rows": 1800,
+  "unique_matrix_sha256": 1800,
+  "strata": [
+    "crystal",
+    "stats"
+  ],
+  "split_counts": {
+    "train": 1440,
+    "test": 180,
+    "val": 180
+  },
+  "n_pulse": 20,
+  "all_pulses_in_each_split": true,
+  "range_per_cell_across_count_and_pulse": {
+    "test": [
+      0,
+      7
+    ],
+    "train": [
+      19,
+      28
+    ],
+    "val": [
+      0,
+      8
+    ]
+  }
+}

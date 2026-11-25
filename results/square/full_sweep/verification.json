@@ -1,0 +1,31 @@
+{
+  "exported_shapes": {
+    "train": [
+      1440,
+      4,
+      32,
+      32
+    ],
+    "val": [
+      180,
+      4,
+      32,
+      32
+    ],
+    "test": [
+      180,
+      4,
+      32,
+      32
+    ]
+  },
+  "key_and_label_order_verified": true,
+  "finite_mu_logvar": true,
+  "total_optimizer_updates": 16200,
+  "fp16_overflows": 0,
+  "training_seconds": 2322.068773599998,
+  "checkpoint_sha256": {
+    "stage1": "578d1141cc386158de1d186ed09ea45847f40d75d1591c19843e41c37839d273",
+    "stage2": "bb788fe160581c9e2fc9ab12a5ed0d5c8d9529ec075c9d2fb73ac8f154ecf15d"
+  }
+}

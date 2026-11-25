@@ -1,0 +1,63 @@
+{
+  "source": "popoff4rtem/Diffraction-Dataset-For-Generative-Models",
+  "sha256": "0ad22ae3df7b52982db4fc5752d9f49777c4530c652c062c3170c1f2eac94234",
+  "columns": [
+    "Matrix",
+    "Crystal",
+    "Stats",
+    "Pulce duration"
+  ],
+  "total_rows": 3600,
+  "included_rows": 1800,
+  "distinct_keys": 1800,
+  "classes": 30,
+  "split_counts": {
+    "train": 1440,
+    "test": 180,
+    "val": 180
+  },
+  "canonical_shape": [
+    250,
+    480
+  ],
+  "source_dtypes": [
+    "float32"
+  ],
+  "distinct_source_shapes": [
+    "(250, 480)"
+  ],
+  "global_min": 0.0,
+  "global_max": 1.0,
+  "first_manifest_matrix": {
+    "key": "143251b58bf43ad5f18c874421f92068b3ae5a72fc73609d98a9f9a6ab7556c7",
+    "shape": [
+      250,
+      480
+    ],
+    "row": 73,
+    "crystal": "Al",
+    "minimum": 0.0,
+    "maximum": 1.0,
+    "mean": 0.060273200273513794
+  },
+  "pulse_levels": 20,
+  "source_stats_counts": {
+    "10000000": 600,
+    "20000000": 600,
+    "50000000": 600,
+    "100000000": 600,
+    "200000000": 600,
+    "500000000": 600
+  },
+  "axes": [
+    "row: wavelength (angstrom), Figure 14",
+    "column: scattering angle (degrees), Figure 14"
+  ],
+  "individual_array_dimensions_after_resize": [
+    1,
+    512,
+    512
+  ],
+  "scale_after_resize": "2*p-1",
+  "manifest_sha256": "f03a0c36f56ea8158191d8ff79047a0b7c6de5929f57e7f5e10d70d8aa50d60c"
+}

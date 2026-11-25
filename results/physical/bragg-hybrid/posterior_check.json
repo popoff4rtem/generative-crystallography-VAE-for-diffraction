@@ -1,0 +1,8 @@
+{
+  "mu_sha256": true,
+  "logvar_sha256": true,
+  "keys": true,
+  "n": 138,
+  "rho": 0.8691561776121858,
+  "source": "results/physical/bragg-known/stage1.pt"
+}

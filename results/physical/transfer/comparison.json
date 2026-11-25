@@ -1,0 +1,914 @@
+{
+  "control": {
+    "recon_psnr": {
+      "mean": 18.40928363800049,
+      "ci95": [
+        17.89226160535106,
+        18.93385989599758
+      ]
+    },
+    "recon_ssim": {
+      "mean": 0.37508745436315183,
+      "ci95": [
+        0.3554463290574926,
+        0.3939703541221442
+      ]
+    },
+    "prior_psnr": {
+      "mean": 17.58009210339299,
+      "ci95": [
+        16.983776843989336,
+        18.175768967690292
+      ]
+    },
+    "prior_ssim": {
+      "mean": 0.5634331283745942,
+      "ci95": [
+        0.545078959826518,
+        0.5810495885985869
+      ]
+    },
+    "n": 108,
+    "silhouette": -0.0017484707059338689,
+    "calinski_harabasz": 18.77206360658727,
+    "davies_bouldin": 2.29849846917955,
+    "knn5_components": 1,
+    "posterior_channel_mean": [
+      0.011614449322223663,
+      -0.017435714602470398,
+      0.018643565475940704,
+      -0.0027980529703199863
+    ],
+    "posterior_channel_std": [
+      0.9837015271186829,
+      0.9868261218070984,
+      0.9863877296447754,
+      0.9894812107086182
+    ],
+    "linear_probe_5fold": 0.1484848484848485,
+    "mi_proxy_70_30": 0.030303030303030304,
+    "real_classifier": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "resnet_score": 1.3538273572921753,
+    "mean_fid": 601.7490103917448,
+    "mse_probability_unclipped": 0.017546668170123465,
+    "mu_sha256": "3c003a76720a442fb0659ddfd659323f3dc31889185190ce73822d3f4a6ee419",
+    "logvar_sha256": "7e7a9fef77726e5d6c7a4a69417dc84ea57d431d3b086ec56b7065eebc5497da",
+    "geometry": {
+      "compound_ids": [
+        0,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        29
+      ],
+      "sample_counts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "n_compounds": 18,
+      "n_distinct_property_vectors": 18,
+      "n_pairs": 153,
+      "latent_dimensions": 4096,
+      "rho": 0.1610677763928538,
+      "p_positive": 0.0816,
+      "seed": 42,
+      "exact": false,
+      "n_permutations": 9999
+    },
+    "generation": {
+      "fixed_noise": {
+        "requested": [
+          1.979200005531311,
+          2.0344998836517334,
+          2.0399999618530273,
+          2.0406999588012695,
+          2.0871999263763428,
+          2.2253000736236572,
+          2.337899923324585,
+          2.3382999897003174,
+          2.4735000133514404,
+          2.8578999042510986,
+          2.993499994277954,
+          3.1352999210357666,
+          3.1783130168914795,
+          3.265899896621704,
+          3.3622000217437744,
+          3.54259991645813,
+          3.9632999897003174,
+          4.289999961853027
+        ],
+        "detected": [
+          1.9875,
+          2.0125,
+          2.0375,
+          2.0125,
+          2.0125,
+          2.0375,
+          2.3375000000000004,
+          2.3375000000000004,
+          2.3375000000000004,
+          2.8375,
+          1.5625,
+          3.1125000000000003,
+          3.0625,
+          3.0375,
+          2.0125,
+          2.0125,
+          3.9125,
+          2.0125
+        ],
+        "n_detected": 18,
+        "spearman_descriptive": 0.337271957151974,
+        "median_abs_error_angstrom": 0.06274995803832994,
+        "feature_sd_angstrom": 0.5873044104961542
+      },
+      "fixed_condition": {
+        "requested": [
+          2.8578999042510986,
+          2.8578999042510986,
+          2.8578999042510986,
+          2.8578999042510986,
+          2.8578999042510986,
+          2.8578999042510986,
+          2.8578999042510986,
+          2.8578999042510986
+        ],
+        "detected": [
+          2.8125,
+          2.7875,
+          2.7875,
+          2.8375,
+          2.7875,
+          2.7875,
+          2.7875,
+          2.7875
+        ],
+        "n_detected": 8,
+        "spearman_descriptive": null,
+        "median_abs_error_angstrom": 0.07039990425109854,
+        "feature_sd_angstrom": 0.01860059522857106,
+        "mean_pixel_sd": 0.032816722989082336
+      },
+      "feature": "last_line calibrated d-spacing (angstrom)",
+      "seed": 42,
+      "generation": "discrete labels"
+    }
+  },
+  "stage1": {
+    "recon_psnr": {
+      "mean": 18.234560666260897,
+      "ci95": [
+        17.73174955425439,
+        18.74837218368495
+      ]
+    },
+    "recon_ssim": {
+      "mean": 0.6165671781809242,
+      "ci95": [
+        0.6038919788543824,
+        0.6290481392984036
+      ]
+    },
+    "prior_psnr": {
+      "mean": 16.870478841993545,
+      "ci95": [
+        16.17037881171262,
+        17.554559222857158
+      ]
+    },
+    "prior_ssim": {
+      "mean": 0.5712801480182895,
+      "ci95": [
+        0.5612986224462038,
+        0.5809964866618867
+      ]
+    },
+    "n": 108,
+    "silhouette": -0.007456079591065645,
+    "calinski_harabasz": 230.20080019089633,
+    "davies_bouldin": 2.9555967998010617,
+    "knn5_components": 2,
+    "posterior_channel_mean": [
+      -0.017665483057498932,
+      -0.010129972361028194,
+      0.009031292051076889,
+      -0.001088396878913045
+    ],
+    "posterior_channel_std": [
+      1.0267761945724487,
+      1.0154622793197632,
+      1.0216718912124634,
+      1.017393708229065
+    ],
+    "linear_probe_5fold": 0.09264069264069263,
+    "mi_proxy_70_30": 0.06060606060606061,
+    "real_classifier": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "resnet_score": 1.0944187641143799,
+    "mean_fid": 628.4347777590909,
+    "mse_probability_unclipped": 0.017943064039745542,
+    "mu_sha256": "282d63eb34f62f5ef52c256c7bd882c21cd6541d2db71dd3dc737729f494347e",
+    "logvar_sha256": "0ada79eee0895b4d7c74493ac5f76979b644e0e1cb7b7526548d499be3dbf2c4",
+    "geometry": {
+      "compound_ids": [
+        0,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        29
+      ],
+      "sample_counts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "n_compounds": 18,
+      "n_distinct_property_vectors": 18,
+      "n_pairs": 153,
+      "latent_dimensions": 4096,
+      "rho": 0.5659838097918594,
+      "p_positive": 0.0001,
+      "seed": 42,
+      "exact": false,
+      "n_permutations": 9999
+    },
+    "unseen_compound_test": {
+      "mse_probability_unclipped": 0.021731192960093418,
+      "keys": [
+        "04795e5db1fe32a52cbee2f4832f2430af29e3c201c593cc51b46d240b73f547",
+        "1187508b7a035fe3d109c6bdebca5162568ad5e6d42721a884022ba70098fd17",
+        "0bcaf2db1436b65c752c510772db77452ab1cf9dee3c3a207ea688ee372551d2",
+        "14b48626b7f4a54519d4f8860a0e600734d16a4b0dc89b1b799c9de2d584e142",
+        "070d1949fef2a5b8023c094f77e4c235e4173e6884a97d033db638f06191a402",
+        "152a68fca83fed964aac9a9804ae3675cb09373828f0368bf0c38d9578e306d7",
+        "00b7e1bb43b5284ab6bf483135d5bfb5f4cf9ee585facc232e0c1891585c16e2",
+        "38d6789f70dfed9d2c99e0a83d7644a977d9020bd37eac8088ec1d9e3a9189f5",
+        "0897486eee1d67452ba0271f86ddb7b9daab9600df0551f047fc55084487754c",
+        "0e6d10d0491f07a1fc0a68eab8763220a20958835f55ba6fde100e3242329dad",
+        "040cb817c1394d985dd0d577835f4eb98c469790dda351f40aeb3cd7b420731f",
+        "2952eedd6b618b08b2f8ea644b409873a4808655e8acbe52d6515c9a7e6337b8",
+        "03dd2723bdc715dc077edd6407ae43fd09732716b6ca99135cdb37d8386c562a",
+        "064ddb1003fbfae24a25c4918975edf5de5674627507cc334cb20ef45b8c9b35",
+        "0d58fd38f1aa6c661793e37569aef66b4e66cb6c3edb1d572228d5fe0f80f37e",
+        "1295a7544685a16f4ece56eb2c34fa0a809aaebcef4479ae7e5b71afa531fd85",
+        "01c57a47c3f17bebba7332058e1f3d0c8a045d8a23ea89003b42db7c32dce258",
+        "244338a370c1c0345d4cfdf48283ef4ef64a982479fce4b62887aeb6f283d470",
+        "023d05de45b895179feef8852413f4fe08a4b5fe91397386c726c7b3052c4d92",
+        "0dbbeabd5c826b333252fcfaac5e55d75bfc46f193d119e3249ffff4877f3428",
+        "1637d1f3d1086d79dfdf8fa29ac40d564b9da96889d2ba28e0d3dec727498120",
+        "2baf62c23577c02e98f4c01a87ff6f8179e52dbe664839aee4563474997347f6",
+        "00037c8a45f682fb31807594bf273768ec21cb3b28e937823ff22fef810380b8",
+        "128d9dd7232cb43afa30ca0695d82c4692069cca6dd5590233f39f263b5323be",
+        "12e3f8367603a946f309bfe6a5471a0110f0542f445aec4979c1daa57d46d110",
+        "18ea9a54a6136c7c2de38a2a5d349c4d37645ea584e58c5b64d71d68ff1dddeb",
+        "037f9bd61721f5b620063c99df1efc1d3b4f70c5fbd16077353ac398ff72f4a0",
+        "03e5a7d899301ad738315c3817237fe682346133ee5a839885cfed22a609e0c9",
+        "017f02b0c201cf8bdaf125cfa52ee8b42c808e4455df584ba7ee9608ecbfab56",
+        "131bf1e0af39570a33f6ab432ac2bf0aa304d2024957e4298a9a923a17c2fbcd"
+      ],
+      "mu_sha256": "e69eab2d8d83422b4b28b8310f4f9a42dd9539e425c31302971d14c366c50080",
+      "logvar_sha256": "885bfbf03e0da9753f850bc8331cd8885c04431bad32d2535f9b37681783fd05",
+      "geometry": {
+        "compound_ids": [
+          4,
+          5,
+          6,
+          22,
+          27
+        ],
+        "sample_counts": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "n_compounds": 5,
+        "n_distinct_property_vectors": 5,
+        "n_pairs": 10,
+        "latent_dimensions": 4096,
+        "rho": 0.04242424242424243,
+        "p_positive": 0.44166666666666665,
+        "seed": 42,
+        "exact": true,
+        "n_permutations": 120
+      },
+      "generation": {
+        "requested": [
+          2.0594000816345215,
+          2.2444000244140625,
+          2.555500030517578,
+          3.156949996948242,
+          3.3554999828338623
+        ],
+        "detected": [
+          2.0375,
+          2.0375,
+          2.0375,
+          1.6875,
+          1.6875
+        ],
+        "n_detected": 5,
+        "spearman_descriptive": -0.8660254037844386,
+        "median_abs_error_angstrom": 0.518000030517578,
+        "feature_sd_angstrom": 0.1917028951268082,
+        "materials": [
+          "C_diamond",
+          "Pt",
+          "BeO",
+          "UO2",
+          "C_graphite"
+        ],
+        "seed": 42
+      }
+    },
+    "generation": {
+      "fixed_noise": {
+        "requested": [
+          1.979200005531311,
+          2.268049955368042,
+          2.5569000244140625,
+          2.845750093460083,
+          3.1345999240875244,
+          3.423449993133545,
+          3.7123000621795654,
+          4.001150131225586,
+          4.289999961853027
+        ],
+        "detected": [
+          2.0375,
+          2.0375,
+          2.0375,
+          1.6875,
+          1.6875,
+          1.6875,
+          1.6875,
+          1.6875,
+          1.6875
+        ],
+        "n_detected": 9,
+        "spearman_descriptive": -0.8215838362577491,
+        "median_abs_error_angstrom": 1.4470999240875244,
+        "feature_sd_angstrom": 0.17500000000000004
+      },
+      "fixed_condition": {
+        "requested": [
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244
+        ],
+        "detected": [
+          1.6625,
+          1.3625,
+          1.1375000000000002,
+          1.3125,
+          1.6875,
+          2.0125,
+          1.6875,
+          1.6875
+        ],
+        "n_detected": 8,
+        "spearman_descriptive": null,
+        "median_abs_error_angstrom": 1.4595999240875244,
+        "feature_sd_angstrom": 0.27830802565297524,
+        "mean_pixel_sd": 0.016602126881480217
+      },
+      "feature": "last_line calibrated d-spacing (angstrom)",
+      "seed": 42,
+      "generation": "continuous property only"
+    }
+  },
+  "stage2": {
+    "recon_psnr": {
+      "mean": 18.368712928560043,
+      "ci95": [
+        17.87847208093714,
+        18.87109066336243
+      ]
+    },
+    "recon_ssim": {
+      "mean": 0.5416357379268717,
+      "ci95": [
+        0.5277129972353577,
+        0.5547345180547348
+      ]
+    },
+    "prior_psnr": {
+      "mean": 16.92550230026245,
+      "ci95": [
+        16.233598067583863,
+        17.602950342054722
+      ]
+    },
+    "prior_ssim": {
+      "mean": 0.5071277836406672,
+      "ci95": [
+        0.49752756849759155,
+        0.5164148706597862
+      ]
+    },
+    "n": 108,
+    "silhouette": -0.007456079591065645,
+    "calinski_harabasz": 230.20080019089633,
+    "davies_bouldin": 2.9555967998010617,
+    "knn5_components": 2,
+    "posterior_channel_mean": [
+      -0.017665483057498932,
+      -0.010129972361028194,
+      0.009031292051076889,
+      -0.001088396878913045
+    ],
+    "posterior_channel_std": [
+      1.0267761945724487,
+      1.0154622793197632,
+      1.0216718912124634,
+      1.017393708229065
+    ],
+    "linear_probe_5fold": 0.09264069264069263,
+    "mi_proxy_70_30": 0.06060606060606061,
+    "real_classifier": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "resnet_score": 1.0912117958068848,
+    "mean_fid": 638.6141228352045,
+    "mse_probability_unclipped": 0.017216855431561946,
+    "mu_sha256": "282d63eb34f62f5ef52c256c7bd882c21cd6541d2db71dd3dc737729f494347e",
+    "logvar_sha256": "0ada79eee0895b4d7c74493ac5f76979b644e0e1cb7b7526548d499be3dbf2c4",
+    "geometry": {
+      "compound_ids": [
+        0,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        29
+      ],
+      "sample_counts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "n_compounds": 18,
+      "n_distinct_property_vectors": 18,
+      "n_pairs": 153,
+      "latent_dimensions": 4096,
+      "rho": 0.5659838097918594,
+      "p_positive": 0.0001,
+      "seed": 42,
+      "exact": false,
+      "n_permutations": 9999
+    },
+    "unseen_compound_test": {
+      "mse_probability_unclipped": 0.02096656683521966,
+      "keys": [
+        "04795e5db1fe32a52cbee2f4832f2430af29e3c201c593cc51b46d240b73f547",
+        "1187508b7a035fe3d109c6bdebca5162568ad5e6d42721a884022ba70098fd17",
+        "0bcaf2db1436b65c752c510772db77452ab1cf9dee3c3a207ea688ee372551d2",
+        "14b48626b7f4a54519d4f8860a0e600734d16a4b0dc89b1b799c9de2d584e142",
+        "070d1949fef2a5b8023c094f77e4c235e4173e6884a97d033db638f06191a402",
+        "152a68fca83fed964aac9a9804ae3675cb09373828f0368bf0c38d9578e306d7",
+        "00b7e1bb43b5284ab6bf483135d5bfb5f4cf9ee585facc232e0c1891585c16e2",
+        "38d6789f70dfed9d2c99e0a83d7644a977d9020bd37eac8088ec1d9e3a9189f5",
+        "0897486eee1d67452ba0271f86ddb7b9daab9600df0551f047fc55084487754c",
+        "0e6d10d0491f07a1fc0a68eab8763220a20958835f55ba6fde100e3242329dad",
+        "040cb817c1394d985dd0d577835f4eb98c469790dda351f40aeb3cd7b420731f",
+        "2952eedd6b618b08b2f8ea644b409873a4808655e8acbe52d6515c9a7e6337b8",
+        "03dd2723bdc715dc077edd6407ae43fd09732716b6ca99135cdb37d8386c562a",
+        "064ddb1003fbfae24a25c4918975edf5de5674627507cc334cb20ef45b8c9b35",
+        "0d58fd38f1aa6c661793e37569aef66b4e66cb6c3edb1d572228d5fe0f80f37e",
+        "1295a7544685a16f4ece56eb2c34fa0a809aaebcef4479ae7e5b71afa531fd85",
+        "01c57a47c3f17bebba7332058e1f3d0c8a045d8a23ea89003b42db7c32dce258",
+        "244338a370c1c0345d4cfdf48283ef4ef64a982479fce4b62887aeb6f283d470",
+        "023d05de45b895179feef8852413f4fe08a4b5fe91397386c726c7b3052c4d92",
+        "0dbbeabd5c826b333252fcfaac5e55d75bfc46f193d119e3249ffff4877f3428",
+        "1637d1f3d1086d79dfdf8fa29ac40d564b9da96889d2ba28e0d3dec727498120",
+        "2baf62c23577c02e98f4c01a87ff6f8179e52dbe664839aee4563474997347f6",
+        "00037c8a45f682fb31807594bf273768ec21cb3b28e937823ff22fef810380b8",
+        "128d9dd7232cb43afa30ca0695d82c4692069cca6dd5590233f39f263b5323be",
+        "12e3f8367603a946f309bfe6a5471a0110f0542f445aec4979c1daa57d46d110",
+        "18ea9a54a6136c7c2de38a2a5d349c4d37645ea584e58c5b64d71d68ff1dddeb",
+        "037f9bd61721f5b620063c99df1efc1d3b4f70c5fbd16077353ac398ff72f4a0",
+        "03e5a7d899301ad738315c3817237fe682346133ee5a839885cfed22a609e0c9",
+        "017f02b0c201cf8bdaf125cfa52ee8b42c808e4455df584ba7ee9608ecbfab56",
+        "131bf1e0af39570a33f6ab432ac2bf0aa304d2024957e4298a9a923a17c2fbcd"
+      ],
+      "mu_sha256": "e69eab2d8d83422b4b28b8310f4f9a42dd9539e425c31302971d14c366c50080",
+      "logvar_sha256": "885bfbf03e0da9753f850bc8331cd8885c04431bad32d2535f9b37681783fd05",
+      "geometry": {
+        "compound_ids": [
+          4,
+          5,
+          6,
+          22,
+          27
+        ],
+        "sample_counts": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "n_compounds": 5,
+        "n_distinct_property_vectors": 5,
+        "n_pairs": 10,
+        "latent_dimensions": 4096,
+        "rho": 0.04242424242424243,
+        "p_positive": 0.44166666666666665,
+        "seed": 42,
+        "exact": true,
+        "n_permutations": 120
+      },
+      "generation": {
+        "requested": [
+          2.0594000816345215,
+          2.2444000244140625,
+          2.555500030517578,
+          3.156949996948242,
+          3.3554999828338623
+        ],
+        "detected": [
+          2.0375,
+          2.0375,
+          1.6875,
+          1.6875,
+          1.6875
+        ],
+        "n_detected": 5,
+        "spearman_descriptive": -0.8660254037844386,
+        "median_abs_error_angstrom": 0.8680000305175781,
+        "feature_sd_angstrom": 0.1917028951268082,
+        "materials": [
+          "C_diamond",
+          "Pt",
+          "BeO",
+          "UO2",
+          "C_graphite"
+        ],
+        "seed": 42
+      }
+    },
+    "generation": {
+      "fixed_noise": {
+        "requested": [
+          1.979200005531311,
+          2.268049955368042,
+          2.5569000244140625,
+          2.845750093460083,
+          3.1345999240875244,
+          3.423449993133545,
+          3.7123000621795654,
+          4.001150131225586,
+          4.289999961853027
+        ],
+        "detected": [
+          2.0375,
+          2.0375,
+          1.6875,
+          1.6875,
+          1.6875,
+          1.6875,
+          1.6875,
+          1.6875,
+          1.6875
+        ],
+        "n_detected": 9,
+        "spearman_descriptive": -0.7245688373094719,
+        "median_abs_error_angstrom": 1.4470999240875244,
+        "feature_sd_angstrom": 0.1543354931454345
+      },
+      "fixed_condition": {
+        "requested": [
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244,
+          3.1345999240875244
+        ],
+        "detected": [
+          1.6625,
+          1.3625,
+          1.2875,
+          1.3125,
+          1.6875,
+          1.6875,
+          1.6875,
+          1.6875
+        ],
+        "n_detected": 8,
+        "spearman_descriptive": null,
+        "median_abs_error_angstrom": 1.4595999240875244,
+        "feature_sd_angstrom": 0.18847958396449352,
+        "mean_pixel_sd": 0.0163069237023592
+      },
+      "feature": "last_line calibrated d-spacing (angstrom)",
+      "seed": 42,
+      "generation": "continuous property only"
+    }
+  },
+  "zero-geometry-stage1": {
+    "recon_psnr": {
+      "mean": 17.6897271739112,
+      "ci95": [
+        17.132442250295924,
+        18.25431588027212
+      ]
+    },
+    "recon_ssim": {
+      "mean": 0.3108765577414521,
+      "ci95": [
+        0.28299607217863754,
+        0.3398439430528217
+      ]
+    },
+    "prior_psnr": {
+      "mean": 16.80662860693755,
+      "ci95": [
+        16.173264703927217,
+        17.43517378480346
+      ]
+    },
+    "prior_ssim": {
+      "mean": 0.5089828303014791,
+      "ci95": [
+        0.49083236190662893,
+        0.5260235006334605
+      ]
+    },
+    "n": 108,
+    "silhouette": -0.2757628858089447,
+    "calinski_harabasz": 47.084308672448046,
+    "davies_bouldin": 15.861481105929938,
+    "knn5_components": 1,
+    "posterior_channel_mean": [
+      -0.024815762415528297,
+      0.0476849339902401,
+      -0.03086959943175316,
+      0.037903718650341034
+    ],
+    "posterior_channel_std": [
+      0.9612050652503967,
+      0.9962936639785767,
+      0.9872007966041565,
+      0.975333034992218
+    ],
+    "linear_probe_5fold": 0.10216450216450217,
+    "mi_proxy_70_30": 0.06060606060606061,
+    "real_classifier": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "resnet_score": 1.1608809232711792,
+    "mean_fid": 657.9348619609433,
+    "mse_probability_unclipped": 0.021182586801134877,
+    "mu_sha256": "466c0df159e26cb79dd1709c905bbd948e63fac3613c1a48decc4ba206e9e497",
+    "logvar_sha256": "c5191f86b26330dde61c2b639923c6ca749242c592670ccc0401475f023ba46b",
+    "geometry": {
+      "compound_ids": [
+        0,
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        29
+      ],
+      "sample_counts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "n_compounds": 18,
+      "n_distinct_property_vectors": 18,
+      "n_pairs": 153,
+      "latent_dimensions": 4096,
+      "rho": 0.08551123798801817,
+      "p_positive": 0.2157,
+      "seed": 42,
+      "exact": false,
+      "n_permutations": 9999
+    },
+    "unseen_compound_test": {
+      "mse_probability_unclipped": 0.023613800232609113,
+      "keys": [
+        "04795e5db1fe32a52cbee2f4832f2430af29e3c201c593cc51b46d240b73f547",
+        "1187508b7a035fe3d109c6bdebca5162568ad5e6d42721a884022ba70098fd17",
+        "0bcaf2db1436b65c752c510772db77452ab1cf9dee3c3a207ea688ee372551d2",
+        "14b48626b7f4a54519d4f8860a0e600734d16a4b0dc89b1b799c9de2d584e142",
+        "070d1949fef2a5b8023c094f77e4c235e4173e6884a97d033db638f06191a402",
+        "152a68fca83fed964aac9a9804ae3675cb09373828f0368bf0c38d9578e306d7",
+        "00b7e1bb43b5284ab6bf483135d5bfb5f4cf9ee585facc232e0c1891585c16e2",
+        "38d6789f70dfed9d2c99e0a83d7644a977d9020bd37eac8088ec1d9e3a9189f5",
+        "0897486eee1d67452ba0271f86ddb7b9daab9600df0551f047fc55084487754c",
+        "0e6d10d0491f07a1fc0a68eab8763220a20958835f55ba6fde100e3242329dad",
+        "040cb817c1394d985dd0d577835f4eb98c469790dda351f40aeb3cd7b420731f",
+        "2952eedd6b618b08b2f8ea644b409873a4808655e8acbe52d6515c9a7e6337b8",
+        "03dd2723bdc715dc077edd6407ae43fd09732716b6ca99135cdb37d8386c562a",
+        "064ddb1003fbfae24a25c4918975edf5de5674627507cc334cb20ef45b8c9b35",
+        "0d58fd38f1aa6c661793e37569aef66b4e66cb6c3edb1d572228d5fe0f80f37e",
+        "1295a7544685a16f4ece56eb2c34fa0a809aaebcef4479ae7e5b71afa531fd85",
+        "01c57a47c3f17bebba7332058e1f3d0c8a045d8a23ea89003b42db7c32dce258",
+        "244338a370c1c0345d4cfdf48283ef4ef64a982479fce4b62887aeb6f283d470",
+        "023d05de45b895179feef8852413f4fe08a4b5fe91397386c726c7b3052c4d92",
+        "0dbbeabd5c826b333252fcfaac5e55d75bfc46f193d119e3249ffff4877f3428",
+        "1637d1f3d1086d79dfdf8fa29ac40d564b9da96889d2ba28e0d3dec727498120",
+        "2baf62c23577c02e98f4c01a87ff6f8179e52dbe664839aee4563474997347f6",
+        "00037c8a45f682fb31807594bf273768ec21cb3b28e937823ff22fef810380b8",
+        "128d9dd7232cb43afa30ca0695d82c4692069cca6dd5590233f39f263b5323be",
+        "12e3f8367603a946f309bfe6a5471a0110f0542f445aec4979c1daa57d46d110",
+        "18ea9a54a6136c7c2de38a2a5d349c4d37645ea584e58c5b64d71d68ff1dddeb",
+        "037f9bd61721f5b620063c99df1efc1d3b4f70c5fbd16077353ac398ff72f4a0",
+        "03e5a7d899301ad738315c3817237fe682346133ee5a839885cfed22a609e0c9",
+        "017f02b0c201cf8bdaf125cfa52ee8b42c808e4455df584ba7ee9608ecbfab56",
+        "131bf1e0af39570a33f6ab432ac2bf0aa304d2024957e4298a9a923a17c2fbcd"
+      ],
+      "mu_sha256": "80db1b7cef7f2b1e7e48e4461a993c428dac730e456cf3c12c4136df764eba74",
+      "logvar_sha256": "4842f28886238c21d056711c9aac7a1f8aa259c4ee7e5177220c69d6f05801d9",
+      "geometry": {
+        "compound_ids": [
+          4,
+          5,
+          6,
+          22,
+          27
+        ],
+        "sample_counts": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "n_compounds": 5,
+        "n_distinct_property_vectors": 5,
+        "n_pairs": 10,
+        "latent_dimensions": 4096,
+        "rho": -0.04242424242424243,
+        "p_positive": 0.5666666666666667,
+        "seed": 42,
+        "exact": true,
+        "n_permutations": 120
+      },
+      "generation": {
+        "requested": [
+          2.0594000816345215,
+          2.2444000244140625,
+          2.555500030517578,
+          3.156949996948242,
+          3.3554999828338623
+        ],
+        "detected": [
+          1.5875000000000001,
+          1.5875000000000001,
+          1.5875000000000001,
+          2.3375000000000004,
+          2.3375000000000004
+        ],
+        "n_detected": 5,
+        "spearman_descriptive": 0.8660254037844386,
+        "median_abs_error_angstrom": 0.8194499969482418,
+        "feature_sd_angstrom": 0.4107919181288747,
+        "materials": [
+          "C_diamond",
+          "Pt",
+          "BeO",
+          "UO2",
+          "C_graphite"
+        ],
+        "seed": 42
+      }
+    }
+  }
+}

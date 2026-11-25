@@ -1,0 +1,16 @@
+{
+  "source": "Experiments/Latent_DiT_train.ipynb, saved cell outputs",
+  "epoch_count": 100,
+  "epoch_1": 0.754,
+  "epoch_2": 0.3633,
+  "epochs_3_to_end_mean": 0.32850510204081634,
+  "epochs_3_to_end_min": 0.3085,
+  "epochs_3_to_end_max": 0.3479,
+  "gaussian_epsilon_mse": 0.3300561059969935,
+  "gaussian_quartiles_of_time": [
+    0.8646375221235407,
+    0.37714219813915284,
+    0.07239464531343978,
+    0.006050058411840718
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "latents": "results/square/full_sweep",
+  "out": "results/dit/full",
+  "steps": 1800,
+  "seed": 42,
+  "arm": "mean",
+  "diffusers": "0.35.2",
+  "accelerate": "1.10.1",
+  "initial_val_mse": 1.428321361541748,
+  "final_val_mse": 0.13041208684444427,
+  "zero_mse": 0.9991249442100525,
+  "train_sha256": "044e0b4be501c8cba893cd448a3d6cb2711852ad35e300fbf8d5e3c627999422",
+  "val_sha256": "fc4afb0047bc35abd3d36704e9313b77b7ee7af65bcb5b18736bb4131350b11c",
+  "skipped": 0,
+  "center": [
+    -0.034860268235206604,
+    0.004788481164723635,
+    -0.02727612480521202,
+    -0.010735196061432362
+  ],
+  "scale": [
+    0.15806345641613007,
+    0.17335696518421173,
+    0.1787448674440384,
+    0.15007781982421875
+  ],
+  "label_dropout": "Diffusers implementation default",
+  "precision": "Accelerate fp16, FP32 target and loss",
+  "scheduler": {
+    "num_train_timesteps": 700,
+    "beta_start": 0.0001,
+    "beta_end": 0.02,
+    "beta_schedule": "linear",
+    "trained_betas": null,
+    "variance_type": "fixed_small",
+    "clip_sample": false,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "clip_sample_range": 1.0,
+    "sample_max_value": 1.0,
+    "timestep_spacing": "leading",
+    "steps_offset": 0,
+    "rescale_betas_zero_snr": false,
+    "_use_default_values": [
+      "trained_betas",
+      "dynamic_thresholding_ratio",
+      "rescale_betas_zero_snr",
+      "thresholding",
+      "variance_type",
+      "sample_max_value",
+      "steps_offset",
+      "timestep_spacing",
+      "clip_sample_range"
+    ]
+  },
+  "optimizer": "AdamW, lr=1e-4, beta=(.9,.95), wd=1e-4, no LR scheduler"
+}

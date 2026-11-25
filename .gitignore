@@ -1,1 +1,6 @@
 datasets/*.pkl
+/inputs/
+/results/**/*.pt
+/results/**/*.npz
+__pycache__/
+*.py[cod]
