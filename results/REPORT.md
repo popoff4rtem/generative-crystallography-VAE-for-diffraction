@@ -1,5 +1,7 @@
 # Квадратный cVAE для нейтронной дифракции
 
+[Новый эксперимент на RTX 4070 — подбор push и pull, дообучение декодера и сравнение cVAE с DiT](rtx4070-512/README.md)
+
 Эксперименты выполнены на одной RTX 4070. Исходные данные — симулированные времяпролётные карты McStas, преобразованные в вероятности присутствия дифракционной линии. Все результаты ниже относятся к этому представлению. Конфигурации и команды приведены в [руководстве по воспроизведению](reproduce.md). Веса и примеры генерации доступны в [трёх архивах релиза](downloads.md).
 
 Для реконструкции карт 30 веществ и обучения DiT выбран квадратный cVAE после дообучения декодера. Для задания межплоскостного расстояния d_max и анализа геометрии 23 веществ выбран компактный энкодер с полноразмерным физическим декодером до его дополнительной адаптации. Для обратной диффузии выбран DiT на поканально стандартизованных апостериорных средних. [Квадратный cVAE (ZIP)](https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/square-cvae-research-v1/square-models.zip) · [Физически обусловленный cVAE (ZIP)](https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/square-cvae-research-v1/physical-models.zip) · [DiT (ZIP)](https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/square-cvae-research-v1/dit-models.zip) · [Контрольные суммы результатов](artifacts.sha256)
