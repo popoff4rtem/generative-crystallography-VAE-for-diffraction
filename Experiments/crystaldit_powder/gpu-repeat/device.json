@@ -1,0 +1,8 @@
+{
+  "device": "NVIDIA GeForce RTX 4070",
+  "torch": "2.4.0",
+  "cuda": "11.8",
+  "seed": 1791,
+  "steps": 2401,
+  "best_validation": 0.8986177444458008
+}
