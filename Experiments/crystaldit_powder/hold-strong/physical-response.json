@@ -1,0 +1,48 @@
+{
+  "n": 30,
+  "quality": {
+    "psnr": 15.50558090209961,
+    "ssim": 0.6270395716031393,
+    "score": 3.5074418025539966,
+    "fid": 491.6379488629356,
+    "per_class": {
+      "Ba": 807.6381755714223,
+      "C_diamond": 671.3257718901485,
+      "Ge": 427.9055405130261,
+      "Mo": 316.7333703941258,
+      "Zn": 234.58688594595537
+    }
+  },
+  "generated_within_material_pixel_variance": 0.00018567137885838747,
+  "real_within_material_pixel_variance_512": 0.003112870268523693,
+  "real_matched_edges": {
+    "eligible": 30,
+    "detected": 30,
+    "median_abs_error_A": 0.061899999999999844,
+    "within_point15_A": 1.0
+  },
+  "generated_matched_edges": {
+    "eligible": 30,
+    "detected": 30,
+    "median_abs_error_A": 0.41279999999999983,
+    "within_point15_A": 0.2
+  },
+  "dilation": {
+    "n": 30,
+    "median_observed_over_expected": 1.1117849201536298,
+    "increasing": 1.0
+  },
+  "permuted_condition": {
+    "psnr": 14.546124458312988,
+    "ssim": 0.5943039198716481,
+    "score": 3.5267357533903194,
+    "fid": 730.17648240721,
+    "per_class": {
+      "Ba": 684.0766156440604,
+      "C_diamond": 1037.840792835536,
+      "Ge": 563.440204099086,
+      "Mo": 683.1754354727938,
+      "Zn": 682.3493639845742
+    }
+  }
+}

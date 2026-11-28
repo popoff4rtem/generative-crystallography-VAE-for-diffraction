@@ -1,0 +1,1 @@
+{"encoder_max_difference": 4.172325134277344e-07, "decoder_max_difference": 4.5299530029296875e-06, "epsilon_max_difference": 2.1457672119140625e-06, "materials": ["Al", "Ba", "Cs", "Mo"], "steps": 50}

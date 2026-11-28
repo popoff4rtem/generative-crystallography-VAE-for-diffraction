@@ -1,0 +1,32 @@
+{
+  "n": 180,
+  "n_materials": 30,
+  "centroid_geometry": {
+    "rho": 0.8324491899401842,
+    "p": 0.0002,
+    "permutations": 4999
+  },
+  "silhouette_means": 0.618571937084198,
+  "silhouette_single_draw": -0.04952284321188927,
+  "posterior_max_abs_mean": 0.03763846307992935,
+  "posterior_std_range": [
+    0.9821270108222961,
+    1.0127711296081543
+  ],
+  "normal_projection_ks_median": 0.013326391941966859,
+  "chi2_radius_ks": 0.018733120138695436,
+  "connections": {
+    "means": {
+      "3": 27,
+      "5": 27,
+      "10": 2,
+      "15": 1
+    },
+    "posterior": {
+      "3": 1,
+      "5": 1,
+      "10": 1,
+      "15": 1
+    }
+  }
+}
