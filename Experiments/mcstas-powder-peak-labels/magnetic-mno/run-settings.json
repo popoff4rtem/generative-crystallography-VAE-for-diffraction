@@ -1,0 +1,37 @@
+{
+  "instrument_sha256": "f69d8678ea210d8a8b518f3120e17e5decf2779804fd021cbbb901f2a267af59",
+  "mcrun": "mcrun",
+  "version": "3.5.1",
+  "samples": [
+    {
+      "path": "MnO_2K.laz",
+      "sha256": "1c74e24909e0e9400b5b9dcc63a50b8ea57810c0995810d4fb6aef01d8b02462"
+    }
+  ],
+  "ncount": [
+    150000000
+  ],
+  "pulse_us": [
+    300.0
+  ],
+  "first_seed": 9201,
+  "keep_monitor": true,
+  "axes": [
+    "lambda_A",
+    "longitude_deg"
+  ],
+  "edges": [
+    [
+      0.1,
+      10,
+      512
+    ],
+    [
+      -170,
+      170,
+      512
+    ]
+  ],
+  "replicates": 4,
+  "sample_split": 16
+}

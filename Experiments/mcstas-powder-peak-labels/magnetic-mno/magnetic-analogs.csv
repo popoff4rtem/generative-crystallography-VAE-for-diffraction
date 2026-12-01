@@ -1,0 +1,6 @@
+id,split,formula,composition_key,length_a,length_b,length_c,angle_alpha,angle_beta,angle_gamma,spacegroup_number,cell_setting,magnetic_evidence,magnetic_doi,origin
+mp-19009,candidate_train,NiO,Ni:1;O:1,2.98307704,2.98308198,5.15994095,106.80216283,73.19772653,119.99806323,225,,rocksalt parent; type-II AFM,10.1103/PhysRev.110.1333,MP-20 train f857f598d6f6cca5dc1ea0582d228f12dcc2c2ea
+mp-559798,candidate_train,NiF2,F:2;Ni:1,4.701265,4.701265,3.120903,90.0,90.0,90.0,136,,rutile AFM; distinct moment direction,10.1103/PhysRev.90.779,MP-20 train f857f598d6f6cca5dc1ea0582d228f12dcc2c2ea
+mp-555908,candidate_train,CoF2,Co:1;F:2,3.218556,4.746797,4.746797,90.0,90.0,90.0,136,,"rutile AFM, two sublattices",10.1103/PhysRev.90.779,MP-20 train f857f598d6f6cca5dc1ea0582d228f12dcc2c2ea
+mp-560902,candidate_train,MnF2,F:2;Mn:1,3.348187,4.961992,4.961992,90.0,90.0,90.0,136,,"rutile AFM, two sublattices",10.1103/PhysRev.90.779,MP-20 train f857f598d6f6cca5dc1ea0582d228f12dcc2c2ea
+mp-2065,candidate_train,MnS,Mn:1;S:1,3.63448921,6.24233396,3.63448942,106.92479179,60.00000504,106.92477984,225,,"alpha-MnS, rocksalt type-II AFM",10.1103/PhysRev.104.924,MP-20 train f857f598d6f6cca5dc1ea0582d228f12dcc2c2ea
