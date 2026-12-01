@@ -2,6 +2,8 @@
 
 Для одного низкотемпературного образца MnO выполнен перенос нейтронов на геометрии проекта. Пики магнитной структуры появляются в расчёте. Их положения на карте смещены, а отношения площадей и ширины заметно отличаются от измерений HRPT. Самый чистый результат для будущей модели — зависимость магнитной площади от искажения ячейки, которую можно проверять непосредственно по двум опубликованным экспериментам.
 
+[Почему магнитные пики сдвинуты по углу: проверка траекторий и параллакса на четырёх реализациях](angle-audit/README.md)
+
 ![Измеренные профили и единственный отрендеренный образец](benchmark.png)
 
 [Скачать контроль MnO с измерениями и исходными мониторами McStas](https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mno-magnetic-powder-control-v1/MnO-control.zip) · [Скачать 9 999 структур для обучения](https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mno-magnetic-powder-control-v1/MnO-training-candidates.zip)
