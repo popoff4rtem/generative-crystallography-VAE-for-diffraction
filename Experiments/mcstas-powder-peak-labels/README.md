@@ -1,0 +1,23 @@
+# Форма и интенсивность дифракционных пиков
+
+Разметка для генеративных моделей на 11 расчётных картах McStas и шести именованных картах SwinWnet. Для каждого наблюдаемого максимума сохранены его положение, форма с единичной вершиной и пиковая интенсивность относительно сильнейшего пика той же карты. Для каждой карты также сохранено число наблюдаемых вершин.
+
+[Отчёт, определение полей и результаты проверки](labeling-generative/README.md) · [Скачать весь эксперимент одним ZIP-файлом](https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-peak-labels-v1/generative-peak-labels.zip)
+
+![Слабые пики LaBr₃ и их высоты в независимой симуляции](labeling-generative/LaBr3-low-d.png)
+
+## Повторить расчёт
+
+Из этого каталога выполните команду для одной исходной карты. Потребуются NumPy, pandas и SciPy.
+
+```bash
+python d_intervals.py new-elements/LaBr3/raw-500M-split16/LaBr3/000.pkl my-output --target generative
+```
+
+Для полной проверки понадобятся также matplotlib и PyTorch.
+
+```bash
+python check_peak_shapes.py reproduced --published-test reference/test_data.pkl
+```
+
+[Исходные карты десяти порошков](pilot512-raw/) · [Контрольные события](pilot512-events/) · [Данные LaBr₃](new-elements/LaBr3/) · [Шесть карт SwinWnet и результаты обоих режимов](labeling-generative/SwinWNet/) · [Опубликованный тест SwinWnet, исходная ревизия](https://github.com/popoff4rtem/SwinWNet-A-Deep-Learning-framework-for-multimodal-processing-of-2D-neutron-diffraction-data/blob/54ecb4b00eb5518bbe16b4f809c4ad2029383304/datasets/test_data.pkl)
