@@ -6,6 +6,29 @@
 
 На контрольной карте RTX 4070 обработано 4 984 238 попаданий. Суммарная интенсивность отличается от среднего четырёх реализаций McStas на 0,83%, относительное L1-различие после укрупнения до 16 × 16 составляет 9,38%. Центры двух контрольных максимумов составляют 22,5° и 56,6°. Алгоритм нашёл 15 пиков в полном профиле. У одного соединения при независимых seed число слабых обнаруживаемых вершин может различаться. [Проверка CUDA и допуски](gpu-control.json).
 
+## Компактный набор для обучения по разметке
+
+В `shape-bank.npz` записаны физическая сетка детектора, непрерывные формы и таблица пиков. Для каждой новой строки сборщик восстанавливает все 512 × 512 пикселей и сравнивает их с массивом `target` из полного архива. Порядок записей совпадает с `raw-profiles.npz`. Пять дополнительных строк относятся к выделенному магнитному сигналу тех же пяти упорядоченных фаз. Реестр `conditions.jsonl.gz` связывается по `record_key`, поэтому у магнитного вклада и полного сигнала одной фазы общие параметры образца.
+
+```python
+import gzip
+import json
+import numpy as np
+
+with np.load('shape-bank.npz', allow_pickle=False) as bank:
+    i = 0
+    key = str(bank['record_key'][i])
+    channel = str(bank['channel'][i])
+    target = bank['shape'][i][bank['pixel_bin']]
+    lo, hi = bank['peak_offsets'][i:i+2]
+    count = int(hi-lo)
+    relative_heights = bank['peak_height_ratio'][lo:hi]
+with gzip.open('conditions.jsonl.gz', 'rt', encoding='utf-8') as f:
+    condition = next(row for row in map(json.loads,f) if row['record_key'] == key)
+with np.load('raw-profiles.npz', allow_pickle=False) as profiles:
+    measured_I_d = profiles['I_sum'][i]
+```
+
 ## Как прочитать одну запись
 
 ```python
