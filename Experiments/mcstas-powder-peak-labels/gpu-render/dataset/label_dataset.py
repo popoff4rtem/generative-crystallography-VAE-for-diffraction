@@ -64,8 +64,17 @@ def make_plan(conditions, size):
                 groups[group].append(f"{channel}/{origin}/{row['id']}")
     keys = [k for group in groups.values() for k in group]
     assert len(keys) == len(conditions) and set(keys) == set(conditions)
-    return {f'{name}-{j//size:04}': group[j:j+size] for name, group in groups.items()
-            for j in range(0, len(group), size)}
+    plan = {}
+    for name, group in groups.items():
+        # Keep each nuclear shard within one bank, matching the order of the CUDA queue.
+        batches = [group] if name in ('control','ordered') else [
+            [key for key in group if int(key.rsplit('mp-',1)[1]) % 4 == bank] for bank in range(4)]
+        index = 0
+        for batch in batches:
+            for j in range(0,len(batch),size):
+                plan[f'{name}-{index:04}'] = batch[j:j+size]
+                index += 1
+    return plan
 
 
 def targets(image):

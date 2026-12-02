@@ -73,19 +73,28 @@ def run(args):
               'control_laz':digest(control/'MnO_2K.laz')}
         keys=SEEDS[:1] if args.check_only else SEEDS
         paths={s:ROOT/'beams'/f'beam-{s}.npz' for s in keys}
-        plan['beams']={str(s):digest(p) for s,p in paths.items()}
+        expected_beams=json.loads((ROOT/'beam-sha256.json').read_text())
+        plan['beams']={str(seed):expected_beams[str(seed)] for seed in keys}
         for name,folder in ({} if args.check_only else groups).items():
             plan[name]=[digest(folder/f) for f in ('render-index.csv','nuclear-inputs.tar.gz')]
         p=out/('control-plan.json' if args.check_only else 'plan.json')
         if p.exists() and json.loads(p.read_text())!=plan:
             raise ValueError('Configuration changed; choose another output directory')
         write_json(p,plan)
-        beams={}
-        for seed,path in paths.items():
-            with np.load(path) as data:
+        def read_beam(seed):
+            path=paths[seed]
+            if not path.is_file():
+                if not args.wait_beams:
+                    raise FileNotFoundError(path)
+                print('Waiting for input beam',seed,flush=True)
+                while not path.is_file():
+                    time.sleep(5)
+            if digest(path)!=expected_beams[str(seed)]:
+                raise ValueError(f'Input checksum mismatch for beam {seed}')
+            with np.load(path,allow_pickle=False) as data:
                 assert int(data['upstream_ncount'])==150000000 and int(data['seed'])==seed
-                beams[seed]=data['rays']
-        control_stats=device.run(SEEDS[0],beams[SEEDS[0]],13579,material((control/'MnO_2K.laz').read_bytes()))
+                return data['rays']
+        control_stats=device.run(SEEDS[0],read_beam(SEEDS[0]),13579,material((control/'MnO_2K.laz').read_bytes()))
         with np.load(control/'four-runs.npz') as data: ref=np.stack(list(data.values()))
         quality=score(ref,control_stats[0])
         quality.update(device=device.name,detected=int(control_stats[2].sum()))
@@ -121,6 +130,9 @@ def run(args):
         if shutil.disk_usage(out).free+estimate<18*1024**3:
             raise OSError('Less than 18 GiB of space is available for this dataset')
         statuspath=out/'status.json';start=time.monotonic();done=0;computed=0
+        # Group by bank so transport and labeling can proceed during later transfers.
+        jobs.sort(key=lambda job: int(job[2].split('-')[1]) % 4)
+        loaded_bank=None
         for channel,subset,mid,row,buf in jobs:
             target=out/channel/subset;target.mkdir(exist_ok=True,parents=True)
             file=target/(mid+'.npz');index=int(mid.split('-')[1])
@@ -133,7 +145,10 @@ def run(args):
                         raise ValueError('Invalid cached map: '+str(file))
             else:
                 ismag=channel=='magnetic'
-                result=device.run(bank,beams[bank],seed,material(buf,ismag))
+                if bank!=loaded_bank:
+                    rays=read_beam(bank)
+                    loaded_bank=bank
+                result=device.run(bank,rays,seed,material(buf,ismag))
                 save_map(file,result,meta,ismag)
                 computed+=1
             done+=1
@@ -148,6 +163,7 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('out',type=Path)
     parser.add_argument('--check-only',action='store_true')
+    parser.add_argument('--wait-beams',action='store_true',help='Start on available banks while later files arrive')
     args=parser.parse_args()
     power=ctypes.windll.kernel32.SetThreadExecutionState
     if not power(ctypes.c_uint32(0x80000001)):raise OSError('Temporary Windows power request failed')
