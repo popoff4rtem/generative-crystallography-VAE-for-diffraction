@@ -1,0 +1,130 @@
+/********************************************************************************
+* 
+* McStas, neutron ray-tracing package
+*         Copyright (C) 1997-2008, All rights reserved
+*         Risoe National Laboratory, Roskilde, Denmark
+*         Institut Laue Langevin, Grenoble, France
+* 
+* This file was written by McStasScript, which is a 
+* python based McStas instrument generator written by 
+* Mads Bertelsen in 2019 while employed at the 
+* European Spallation Source Data Management and 
+* Software Centre
+* 
+* Instrument Diffraction_imshow
+* 
+* %Identification
+* Written by: Python McStas Instrument Generator
+* Date: 15:21:28 on November 28, 2026
+* Origin: ESS DMSC
+* %INSTRUMENT_SITE: Generated_instruments
+* 
+* 
+* %Parameters
+* 
+* %End 
+********************************************************************************/
+
+DEFINE INSTRUMENT Diffraction_imshow (string sample="Al.laz", double pulse_us=300
+)
+
+DECLARE 
+%{
+double T1 = 98.3;
+double I1 = 2.64E+11;
+double T2 = 303.1;
+double I2 = 1.19E+11;
+double T3 = 29.9;
+double I3 = 3.1E+11;
+double T;
+double t;
+double pulse_length;
+double source_freq = 60;
+double source_pulse_number = 2;
+%}
+
+INITIALIZE 
+%{
+// Start of initialize for generated Diffraction_imshow
+pulse_length = pulse_us;
+I1 = I1 * pulse_length * 1e-6 * source_freq; 
+I2 = I2 * pulse_length * 1e-6 * source_freq; 
+I3 = I3 * pulse_length * 1e-6 * source_freq; 
+%}
+
+TRACE 
+COMPONENT origin = Progress_bar()
+AT (0, 0, 0) ABSOLUTE
+
+COMPONENT source = Source_gen(
+ dist = 0.1, focus_xw = 0.03,
+ focus_yh = 0.03, lambda0 = 5,
+ dlambda = 4.9, I1 = I1,
+ yheight = 0.04, xwidth = 0.04,
+ T1 = T1, T2 = T2,
+ I2 = I2, T3 = T3,
+ I3 = I3)
+AT (0,0,0) RELATIVE origin
+EXTEND %{
+T = floor(rand01()*source_pulse_number);
+t = rand01()*pulse_length*1e-6 + T*1/source_freq;
+%}
+
+COMPONENT Ch1 = DiskChopper(
+ theta_0 = 8, radius = 0.75,
+ yheight = 0, nu = 60,
+ nslit = 1, delay = 0.000175/2,
+ isfirst = 0)
+AT (0,0,0.101) RELATIVE source
+
+COMPONENT Ch11 = DiskChopper(
+ theta_0 = 8, radius = 0.75,
+ yheight = 0, nu = -60,
+ nslit = 1, delay = 0.000175/2,
+ isfirst = 0)
+AT (0,0,1e-6) RELATIVE PREVIOUS
+
+COMPONENT monitor_ndt_ch11 = Monitor_nD(
+ xwidth = 0.1, yheight = 0.1,
+ restore_neutron = 1, options = "t limits =[-0.00001 0.2] bins = 600")
+AT (0, 0,1e-5) RELATIVE Ch1
+
+COMPONENT guide = Guide_gravity(
+ w1 = 0.03, h1 = 0.03,
+ w2 = 0.03, h2 = 0.03,
+ l = 5.5, m = 2.5)
+AT (0,0,0.01) RELATIVE PREVIOUS
+
+COMPONENT bender = Bender(
+ w = 0.03, h = 0.03,
+ r = 870, k = 2,
+ l = 12, ma = 2.5,
+ mi = 2.5, ms = 2.5)
+AT (0,0,5.51) RELATIVE PREVIOUS
+
+COMPONENT Mon_source_lambda = L_monitor(
+ nL = 250, xwidth = 0.1,
+ yheight = 0.1, Lmin = 0,
+ Lmax = 15, restore_neutron = 1)
+AT (0,0,12.01) RELATIVE PREVIOUS
+
+COMPONENT Arm_sample = Arm()
+AT (0, 0, 1.05) RELATIVE PREVIOUS
+
+SPLIT 16 COMPONENT powdern = PowderN(
+ reflections = sample, radius = 0.05,
+ yheight = 0.1)
+AT (0, 0, 0) RELATIVE Arm_sample
+ROTATED (0, 0, 0) RELATIVE PREVIOUS
+
+COMPONENT Detector = Monitor_nD(
+ yheight = 0.5, radius = 0.5,
+ options = "banana theta limits = [-170 170] bins = 512 lambda limits = [0.1 10]] bins 512")
+AT (0, 0, 0) RELATIVE Arm_sample
+
+FINALLY 
+%{
+// Start of finally for generated Diffraction_imshow
+%}
+
+END
