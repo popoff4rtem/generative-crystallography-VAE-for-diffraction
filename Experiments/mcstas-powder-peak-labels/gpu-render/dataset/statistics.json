@@ -1,0 +1,56 @@
+{
+  "stats": {
+    "nuclear_static": {
+      "maps": 9999,
+      "peaks": 106884,
+      "median_peaks": 12,
+      "range": [
+        0,
+        23
+      ],
+      "empty": 767,
+      "median_effective_off_axis_rays": 4078.755143603135,
+      "minimum_effective_off_axis_rays": 1.083902418785504,
+      "effective_off_axis_below_100": 802,
+      "peak_positions_below_0.55_A": 281
+    },
+    "ordered_total": {
+      "maps": 5,
+      "peaks": 64,
+      "median_peaks": 13,
+      "range": [
+        9,
+        16
+      ],
+      "empty": 0,
+      "median_effective_off_axis_rays": 11896.270909851271,
+      "minimum_effective_off_axis_rays": 4190.591006361337,
+      "effective_off_axis_below_100": 0,
+      "peak_positions_below_0.55_A": 0
+    },
+    "control": {
+      "maps": 1,
+      "peaks": 15,
+      "median_peaks": 15,
+      "range": [
+        15,
+        15
+      ],
+      "empty": 0,
+      "median_effective_off_axis_rays": 6957.810529465445,
+      "minimum_effective_off_axis_rays": 6957.810529465445,
+      "effective_off_axis_below_100": 0,
+      "peak_positions_below_0.55_A": 0
+    }
+  },
+  "bytes": 16065873920,
+  "shards": 86,
+  "splits": {
+    "control": 1,
+    "test": 1023,
+    "train": 8008,
+    "validation": 973
+  },
+  "records": 10005,
+  "index_sha256": "b92ecd2389139284503155606a1d6c5e11e71780bee4925b7e804fb0b067080d"
+}
