@@ -1,0 +1,6 @@
+id,formula,channel,status,d_min_A,reflection_rows,laz_sha256,T_K,citation
+mp-560902,MnF2,nuclear_magnetic,ready_magnetic,0.55,161,f43bc41570d8979f7ce3e137435c351b2f5a1c065a2aeafc82da5d002fc0b985,,https://doi.org/10.1139/p10-081
+mp-555908,CoF2,nuclear_magnetic,ready_magnetic,0.55,150,becef804657e2f28f6d9a2b35617c58a55139fbde3a14f8243b0d0de7d23416a,15.0,https://doi.org/10.1107/S0108767303022803
+mp-559798,NiF2,nuclear_magnetic,ready_magnetic,0.55,150,701c21e394247989e2e3444d8cb2ecd6d412c1159b8a54b6a9d3db129ae8e379,,https://doi.org/10.1088/0022-3719/14/33/023
+mp-19009,NiO,nuclear_magnetic,ready_magnetic,0.55,263,173d6fb1547c5cf94fa0603f78c2a54cea5e8a0d883184288d8607211ecf8540,1.8,https://doi.org/10.1107/S205252062400756X
+mp-2065,MnS,nuclear_magnetic,ready_magnetic,0.55,76,6c812990ed1c91897e7ae1cb8847f478acc8b5204f3a3e99ac661eecac1dbb40,4.0,https://doi.org/10.1021/acs.jpcc.1c02956

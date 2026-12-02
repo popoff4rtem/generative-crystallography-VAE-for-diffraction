@@ -44,6 +44,32 @@ def main():
     code = replace_one(code,sig,'#ifdef OPENACC\n      double ray_sum;\n      '+sig.replace('&line_info.my_s_v2_sum','&ray_sum')+'\n      #else\n      '+sig+'\n      #endif')
     expr = 'my_s = line_info.my_s_v2_sum/(v*v)+line_info.my_inc;'
     code = replace_one(code,expr,'#ifdef OPENACC\n      '+expr.replace('line_info.my_s_v2_sum','ray_sum')+'\n      #else\n      '+expr+'\n      #endif')
+    # Magnetic-only tally: preserve full attenuation and weight accepted coherent rays
+    # by the magnetic fraction of their selected reflection. Match PowderN's Q sorting.
+    code = replace_one(code,'double F2;                  /* Value of structure factor */',
+                       'double mag_fraction;\ndouble F2;                  /* Value of structure factor */')
+    code = replace_one(code,'double *w_v,*q_v, *my_s_v2;',
+                       'double *mag_v; int mag_only;\n  double *w_v,*q_v, *my_s_v2;')
+    code = replace_one(code,'i = read_line_data(reflections, &line_info);',
+                       'line_info.mag_only = getenv("MCSTAS_MAGNETIC_TALLY") != NULL;\n    i = read_line_data(reflections, &line_info);')
+    code = replace_one(code,'list[list_count].F2= F2;', '''list[list_count].F2= F2;
+      list[list_count].mag_fraction = 0;
+      if (info->mag_only) {
+        if (sTable.columns != 8 || !sTable.header || !strstr(sTable.header, "magnetic_jF2"))
+          exit(fprintf(stderr,"Missing nuclear and magnetic columns in LAZ"));
+        double nuclear = Table_Index(sTable,i,6), magnetic = Table_Index(sTable,i,7);
+        if (F2<=0 || nuclear<0 || magnetic<0 || fabs(nuclear+magnetic-F2)>1e-8*F2)
+          exit(fprintf(stderr,"Inconsistent partial scattering powers"));
+        list[list_count].mag_fraction = fmin(1.0,magnetic/F2);
+      }''')
+    code = replace_one(code,'line_info.q_v = malloc(line_info.count*sizeof(double));',
+                       'line_info.mag_v = malloc(line_info.count*sizeof(double));\n    if (!line_info.mag_v) exit(1);\n    line_info.q_v = malloc(line_info.count*sizeof(double));')
+    code = replace_one(code,'line_info.q_v[i] = L[i].q*K2V;',
+                       'line_info.mag_v[i] = L[i].mag_fraction;\n      line_info.q_v[i] = L[i].q*K2V;')
+    code = replace_one(code,'double d_phi_thread = d_phi;', 'double ray_mag_fraction=0;\n  double d_phi_thread = d_phi;')
+    code = replace_one(code,'if (line_info.w_v[line])','if (line_info.mag_only) ray_mag_fraction=line_info.mag_v[line];\n          if (line_info.w_v[line])')
+    code = replace_one(code,'p *= pmul;', 'p *= pmul;\n      if (line_info.mag_only) p *= ray_mag_fraction;')
+    code = replace_one(code,'free(line_info.q_v);','free(line_info.mag_v);\n  free(line_info.q_v);')
     # Only affects default search and diagnostic paths; sample.laz is always given explicitly.
     code = code.replace(str(resources).rstrip('/'),'./mcstas-resources')
     (args.out/'Diffraction_imshow.c').write_text(code)

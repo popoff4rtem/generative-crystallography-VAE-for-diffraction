@@ -19,8 +19,11 @@ def sha(path):
         return hashlib.file_digest(f,'sha256').hexdigest()
 
 
-def simulate(exe, sample, seed, ncount, run):
+def simulate(exe, sample, seed, ncount, run, magnetic_tally=False):
     env = dict(os.environ, ACC_DEVICE_TYPE='nvidia', NVCOMPILER_ACC_NOTIFY='1')
+    env.pop('MCSTAS_MAGNETIC_TALLY',None)
+    if magnetic_tally:
+        env['MCSTAS_MAGNETIC_TALLY']='1'
     start = time.monotonic()
     work = Path(run)
     proc = subprocess.run([exe,f'--seed={seed}',f'--ncount={ncount}','--gpu_innerloop=1000000',
@@ -90,6 +93,7 @@ def main():
     parser.add_argument('control',type=Path)
     parser.add_argument('exe',type=Path)
     parser.add_argument('out',type=Path)
+    parser.add_argument('--originals-only',action='store_true',help='Omit explicitly identified reserve compositions')
     parser.add_argument('--check-only',action='store_true')
     args=parser.parse_args()
     args.out.mkdir(exist_ok=True,parents=True)
@@ -99,9 +103,15 @@ def main():
     index=args.inputs/'render-index.csv'
     archive=args.inputs/'nuclear-inputs.tar.gz'
     ncount=150_000_000
+    with index.open() as fp:
+        ready=[r for r in csv.DictReader(fp) if r['status'] in ('ready_nuclear','ready_magnetic')
+               and (not args.originals_only or r.get('origin')!='reserve')]
+    channels={r['channel'] for r in ready}
+    if len(channels)!=1 or not ready: raise ValueError('Expected a nonempty single-channel manifest')
+    channel=channels.pop()
     plan={'executable_sha256':sha(exe),'index_sha256':sha(index),'input_sha256':sha(archive),
           'control_sha256':sha(args.control/'four-runs.npz'),'control_laz_sha256':sha(args.control/'MnO_2K.laz'),
-          'ncount':ncount,'pulse_us':300,'geometry':'512 split16','channel':'nuclear_static'}
+          'ncount':ncount,'pulse_us':300,'geometry':'512 split16','channel':channel,'originals_only':args.originals_only}
     name=args.out/'plan.json'
     if name.exists() and json.loads(name.read_text())!=plan:
         raise ValueError('Output belongs to a different configuration')
@@ -111,22 +121,25 @@ def main():
     (args.out/'gpu-control.json').write_text(json.dumps(detail,indent=2))
     print('GPU MnO control passed',detail,flush=True)
     if args.check_only: return
+    rows={r['id']:r for r in ready}
+    expected_keys=('I','I_err','N','I_magnetic','I_magnetic_err') if channel=='nuclear_magnetic' else ('I','I_err','N')
     with index.open() as f:
-        rows={r['id']:r for r in csv.DictReader(f) if r['status']=='ready_nuclear'}
+        manifest_ids={r['id'] for r in csv.DictReader(f)}
     with tarfile.open(archive,'r|gz') as tar:
         seen=set()
         for member in tar:
             mid=member.name.removesuffix('.laz')
-            if mid in seen or mid not in rows or member.name != mid+'.laz' or not member.isfile():
+            if mid in seen or mid not in manifest_ids or member.name != mid+'.laz' or not member.isfile():
                 raise ValueError('Unexpected input '+member.name)
             seen.add(mid)
+            if mid not in rows: continue
             row=rows[mid]
             seed=1_000_000+int(mid.removeprefix('mp-'))
             out=args.out/(mid+'.npz')
             if out.exists():
                 with np.load(out,allow_pickle=False) as saved:
                     if (str(saved['laz_sha256'])!=row['laz_sha256'] or int(saved['seed'])!=seed
-                            or any(saved[k].shape!=(512,512) or not np.isfinite(saved[k]).all() for k in ('I','I_err','N'))):
+                            or any(saved[k].shape!=(512,512) or not np.isfinite(saved[k]).all() for k in expected_keys)):
                         raise ValueError('Invalid saved result '+mid)
                 continue
             with tempfile.TemporaryDirectory(dir=args.out) as temp:
@@ -134,12 +147,21 @@ def main():
                 sample.write_bytes(tar.extractfile(member).read())
                 if sha(sample)!=row['laz_sha256']: raise ValueError('Damaged LAZ '+mid)
                 data,sec=simulate(exe,sample,seed,ncount,temp)
-                np.savez_compressed(tmp/'result.npz',I=data[0].astype('float32'),I_err=data[1].astype('float32'),
+                extra={}
+                if channel=='nuclear_magnetic':
+                    tally_dir=tmp/'mag-tally'
+                    tally_dir.mkdir()
+                    part,extra_s=simulate(exe,sample,seed,ncount,tally_dir,magnetic_tally=True)
+                    if np.any(part[0]>data[0]*(1+2e-5)+1e-12):
+                        raise ValueError('Magnetic partial intensity exceeds total: '+mid)
+                    extra={'I_magnetic':part[0].astype('float32'),'I_magnetic_err':part[1].astype('float32')}
+                    sec+=extra_s
+                np.savez_compressed(tmp/'result.npz' ,I=data[0].astype('float32'),I_err=data[1].astype('float32'),
                                     N=data[2].astype('int64'),seed=seed,id=mid,laz_sha256=row['laz_sha256'],
-                                    channel='nuclear_static',seconds=sec)
+                                    channel=channel,origin=row.get('origin','original'),isotope_convention=row.get('isotopes','elemental'),seconds=sec,**extra)
                 (tmp/'result.npz').replace(out)
             if len(seen)%10==0 or len(seen)==1: print(len(seen),'/',len(rows),mid,round(sec,2),'s',flush=True)
-    if seen!=set(rows): raise ValueError('Archive is incomplete')
+    if set(rows)-seen: raise ValueError('Archive is incomplete')
 
 
 if __name__=='__main__':

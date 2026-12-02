@@ -28,7 +28,8 @@ def neutron_data(element):
     return (data.coherentScatLenFM(), data.captureXS(), data.incoherentXS())
 
 
-def prepare(structure, manifest, d_min):
+def prepare(structure, manifest, d_min, isotope_data=None):
+    isotope_data = isotope_data or {}
     block = gemmi.cif.read_string(structure['cif']).sole_block()
     crystal = gemmi.make_small_structure_from_block(block)
     if int(block.find_value('_symmetry_Int_Tables_number')) != 1:
@@ -42,10 +43,11 @@ def prepare(structure, manifest, d_min):
     key = ';'.join(f'{el}:{n//common}' for el,n in sorted(counts.items()))
     if key != manifest['composition_key'] or set(elements) == {'Mn','O'}:
         raise ValueError('Composition mismatch or control leakage')
-    unavailable = sorted(e for e in counts if neutron_data(e) is None)
+    atoms = {e: isotope_data[e] if e in isotope_data else neutron_data(e) for e in counts}
+    unavailable = sorted(e for e in counts if atoms[e] is None)
     if unavailable:
         return None, 'no_element_scattering_data:' + ','.join(unavailable), 0
-    data = np.asarray([neutron_data(e) for e in elements])
+    data = np.asarray([atoms[e] for e in elements])
     xyz = np.asarray([list(site.fract) for site in sites])
     cell = crystal.cell
     miller = gemmi.make_miller_array(cell,gemmi.SpaceGroup(1),d_min,unique=True)

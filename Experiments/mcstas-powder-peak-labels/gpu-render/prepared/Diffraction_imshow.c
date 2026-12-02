@@ -2,7 +2,7 @@
  * Format:     ANSI C source code
  * Creator:    McStas <http://www.mcstas.org>
  * Instrument: Diffraction_imshow.instr (Diffraction_imshow)
- * Date:       Wed Dec  2 20:34:32 2026
+ * Date:       Wed Dec  2 20:51:14 2026
  * File:       ./Diffraction_imshow.c
  * CFLAGS=
  */
@@ -12687,6 +12687,7 @@ void ExtendedReflecFunc(double mc_pol_q, double *mc_pol_par, double *mc_pol_r) {
 
 struct line_data
 {
+double mag_fraction;
 double F2;                  /* Value of structure factor */
 double q;                   /* Qvector */
 int j;                      /* Multiplicity */
@@ -12719,6 +12720,7 @@ struct line_info_struct
   double my_a_v;
   double my_inc;
   double lfree; // store mean free path for the last event;
+  double *mag_v; int mag_only;
   double *w_v,*q_v, *my_s_v2;
   double radius_i,xwidth_i,yheight_i,zdepth_i;
   double v; /* last velocity (cached) */
@@ -12982,6 +12984,15 @@ struct line_info_struct
       list[list_count].DWfactor = DWfactor;
       list[list_count].w = w;
       list[list_count].F2= F2;
+      list[list_count].mag_fraction = 0;
+      if (info->mag_only) {
+        if (sTable.columns != 8 || !sTable.header || !strstr(sTable.header, "magnetic_jF2"))
+          exit(fprintf(stderr,"Missing nuclear and magnetic columns in LAZ"));
+        double nuclear = Table_Index(sTable,i,6), magnetic = Table_Index(sTable,i,7);
+        if (F2<=0 || nuclear<0 || magnetic<0 || fabs(nuclear+magnetic-F2)>1e-8*F2)
+          exit(fprintf(stderr,"Inconsistent partial scattering powers"));
+        list[list_count].mag_fraction = fmin(1.0,magnetic/F2);
+      }
       list[list_count].Epsilon = Epsilon;
 
       /* adjust multiplicity if j-column + multiple d-spacing lines */
@@ -15571,6 +15582,7 @@ _class_PowderN *class_PowderN_init(_class_PowderN *_comp
   }
 
   if (reflections && strlen(reflections) && strcmp(reflections, "NULL") && strcmp(reflections, "0")) {
+    line_info.mag_only = getenv("MCSTAS_MAGNETIC_TALLY") != NULL;
     i = read_line_data(reflections, &line_info);
     if (i == 0)
       exit(fprintf(stderr,"PowderN: %s: reflection file %s is not valid.\n"
@@ -15617,6 +15629,8 @@ _class_PowderN *class_PowderN_init(_class_PowderN *_comp
   if (line_info.V_0 > 0 && i) {
     L = line_info.list;
 
+    line_info.mag_v = malloc(line_info.count*sizeof(double));
+    if (!line_info.mag_v) exit(1);
     line_info.q_v = malloc(line_info.count*sizeof(double));
     line_info.w_v = malloc(line_info.count*sizeof(double));
     line_info.my_s_v2 = malloc(line_info.count*sizeof(double));
@@ -15629,6 +15643,7 @@ _class_PowderN *class_PowderN_init(_class_PowderN *_comp
                  *(L[i].j * L[i].F2 / L[i].q)*line_info.XsectionFactor;
       /* Is not yet divided by v^2 */
       /* Squires [3.103] */
+      line_info.mag_v[i] = L[i].mag_fraction;
       line_info.q_v[i] = L[i].q*K2V;
       line_info.w_v[i] = L[i].w;
     }
@@ -17096,6 +17111,7 @@ void class_PowderN_trace(_class_PowderN *_comp
   // Variables calculated within thread for thread purpose only 
   char type = '\0';
   int itype = 0;
+  double ray_mag_fraction=0;
   double d_phi_thread = d_phi;
   // These ones are injected back to struct at the end of TRACE in non-OpenACC case
   int nb_reuses = line_info.nb_reuses;
@@ -17236,7 +17252,8 @@ void class_PowderN_trace(_class_PowderN *_comp
           /* choose line */
 			if (Nq > 1) line=floor(Nq*rand01());  /* Select between Nq powder lines */
 			else line = 0;
-			if (line_info.w_v[line])
+			if (line_info.mag_only) ray_mag_fraction=line_info.mag_v[line];
+          if (line_info.w_v[line])
 				arg = line_info.q_v[line]*(1+line_info.w_v[line]*randnorm())/(2.0*v);
 			else
 				arg = line_info.q_v[line]/(2.0*v);
@@ -17439,6 +17456,7 @@ void class_PowderN_trace(_class_PowderN *_comp
 	itype = 3;
       }
       p *= pmul;
+      if (line_info.mag_only) p *= ray_mag_fraction;
     } /* Neutron leaving since it has passed already */
   } /* else transmit non interacting neutrons */
   
@@ -18658,6 +18676,7 @@ _class_PowderN *class_PowderN_finally(_class_PowderN *_comp
   SIG_MESSAGE("[_powdern_finally] component powdern=PowderN() FINALLY [./mcstas-resources/samples/PowderN.comp:1236]");
 
   free(line_info.list);
+  free(line_info.mag_v);
   free(line_info.q_v);
   free(line_info.w_v);
   free(line_info.my_s_v2);
