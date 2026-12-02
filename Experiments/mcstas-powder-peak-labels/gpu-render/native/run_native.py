@@ -38,7 +38,16 @@ def save_map(path,stats,metadata,magnetic):
         raise ValueError(f'Invalid intensity or counts for {path.name}')
     if magnetic and (not mag.sum()>0 or np.any(mag>intensity*(1+1e-10))):
         raise ValueError('Magnetic partial intensity is inconsistent with total')
-    fields=dict(I=intensity.astype('float32'),I_err=uncertainty(intensity,square,counts).astype('float32'),
+    # Effective sample size quantifies concentration in a few high-weight rays.
+    # Exclude the central ±5° direct beam for a second diffraction-sensitive diagnostic.
+    away=np.abs(-170+(np.arange(512)+.5)*340/512)>5
+    def effective(i,s2):
+        return float(i.sum()**2 / s2.sum()) if s2.sum()>0 else 0.
+    fields_qc={'effective_rays':effective(intensity,square),
+               'effective_off_axis_rays':effective(intensity[:,away],square[:,away]),
+               'weighted_pixels':int(np.count_nonzero(intensity))}
+    if magnetic:fields_qc['effective_magnetic_rays']=effective(mag,mag_square)
+    fields=dict(qc_json=json.dumps(fields_qc),I=intensity.astype('float32'),I_err=uncertainty(intensity,square,counts).astype('float32'),
                 N=counts.astype('int32'),metadata=json.dumps(metadata,sort_keys=True))
     if magnetic:
         fields.update(I_magnetic=mag.astype('float32'),I_magnetic_err=uncertainty(mag,mag_square,counts).astype('float32'))
