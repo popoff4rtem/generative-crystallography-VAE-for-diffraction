@@ -9,7 +9,12 @@ class Cuda:
     def __init__(self,source):
         toolkit=Path(os.environ.get('CUDA_PATH',r'C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.6'))
         self.dll_path=os.add_dll_directory(str(toolkit/'bin'))
-        self.rt=C.WinDLL(str(next((toolkit/'bin').glob('nvrtc64_*.dll'))))
+        # Toolkit 12.6 can ship an alternative DLL without its matching builtins.
+        libraries = sorted(p for p in (toolkit/'bin').glob('nvrtc64_*.dll')
+                           if not p.name.lower().endswith('.alt.dll'))
+        if not libraries:
+            raise FileNotFoundError('Standard NVRTC compiler missing in ' + str(toolkit/'bin'))
+        self.rt=C.WinDLL(str(libraries[0]))
         self.driver=C.WinDLL('nvcuda.dll')
         self.call('cuInit',0)
         device=C.c_int(); self.call('cuDeviceGet',C.byref(device),0)

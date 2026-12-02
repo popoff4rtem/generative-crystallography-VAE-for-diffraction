@@ -11,10 +11,16 @@ STEP = float(CENTERS[1] - CENTERS[0])
 FIELDS = ['d_low_A', 'd_peak_A', 'd_high_A', 'contrast', 'sector_score', 'profile']
 
 
-def geometry(shape):
+def detector_axis(low, high, n, bin_centers):
+    if bin_centers:
+        return low + (np.arange(n, dtype=np.float32) + .5) * ((high - low) / n)
+    return np.linspace(low, high, n, dtype=np.float32)
+
+
+def geometry(shape, *, bin_centers=False):
     ny, nx = shape
-    phi = np.linspace(-170, 170, nx, dtype=np.float32)
-    wavelength = np.linspace(.1, 10, ny, dtype=np.float32)
+    phi = detector_axis(-170, 170, nx, bin_centers)
+    wavelength = detector_axis(.1, 10, ny, bin_centers)
     with np.errstate(divide='ignore'):
         d = wavelength[:, None] / (2 * np.sin(np.deg2rad(abs(phi)) / 2))
     edges = np.r_[CENTERS[0] - STEP / 2, (CENTERS[1:] + CENTERS[:-1]) / 2,

@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 from scipy.signal import find_peaks, peak_prominences
 
-from d_intervals import CENTERS, STEP, bank_profiles, geometry
+from d_intervals import CENTERS, STEP, bank_profiles, detector_axis, geometry
 
 
 @dataclass(frozen=True)
@@ -148,16 +148,16 @@ def support_groups(apices):
     return groups
 
 
-def generative_target(matrix, support=None):
+def generative_target(matrix, support=None, *, bin_centers=False):
     image = np.asarray(matrix, dtype=np.float32)
     if image.ndim != 2 or min(image.shape) < 8 or not np.isfinite(image).all() or np.any(image < 0):
         raise ValueError('Expected finite nonnegative intensities on a 2D detector grid')
-    d, bins = geometry(image.shape)
+    d, bins = geometry(image.shape, bin_centers=bin_centers)
     valid = np.isfinite(d) & (d <= 7.5)
     raw = np.zeros(len(CENTERS), dtype=np.float32)
     np.add.at(raw, bins[valid], image[valid])
     y, banks = bank_profiles(image, bins, valid)
-    back = abs(np.linspace(-170, 170, image.shape[1])) >= 110
+    back = abs(detector_axis(-170, 170, image.shape[1], bin_centers)) >= 110
     sector, sector_banks = bank_profiles(image, bins, valid & back)
     apices = summits(y, banks, sector, sector_banks, *mirror_evidence(image, bins, valid))
     if support is not None:
@@ -212,9 +212,9 @@ def generative_target(matrix, support=None):
     return target, bands, profile
 
 
-def native_shapes(image, profile, bands):
+def native_shapes(image, profile, bands, *, bin_centers=False):
     """Preserve measured detector pixels including variation along the arc."""
-    d, bins = geometry(image.shape)
+    d, bins = geometry(image.shape, bin_centers=bin_centers)
     owner = np.where(np.isfinite(d) & (d <= 7.5), profile.peak_id.to_numpy()[bins], 0)
     maxima = np.zeros(len(bands)+1, dtype=float)
     np.maximum.at(maxima, owner.ravel(), np.asarray(image).ravel())
