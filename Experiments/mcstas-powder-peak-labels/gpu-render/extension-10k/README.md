@@ -7,3 +7,18 @@
 [Расширенный выпуск](https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/tag/mcstas-powder-512-labeled-v2) · [Пример загрузки](../dataset/README.md). Для обучения по разметке достаточно объединённых файлов shape-bank.npz, raw-profiles.npz и conditions.jsonl.gz. Идентификаторы исходных архивов и прямые ссылки для обеих частей даны в общем manifest.json. Индекс сохраняет пустые детекции, статистику взвешенных событий и номера исходных архивов. Пять магнитных вкладов из первого выпуска имеют те же физические условия, что их полные карты.
 
 Для повторения на Windows поместите каталог extension-10k рядом с gpu-render, в корень развёрнутого эксперимента v1. В этом каталоге должны быть prepare_powders.py из gpu-render и compact_labels.py из gpu-render/dataset, а в среде нужна Gemmi 0.7.3. Файл run_extension.py запускает проверку MnO и серию на RTX. merge_dataset.py проверяет и собирает общий набор. Скрипт publish_extension.py предназначен для проверенной публикации в отдельный релиз проекта.
+
+## Загрузка примера для обучения
+
+Поместите рядом shape-bank.npz, raw-profiles.npz и conditions.jsonl.gz из второго выпуска. Модуль [training_data.py](training_data.py) загружает компактные массивы в память один раз и восстанавливает только нужную двумерную карту. Каждая запись содержит структуру, параметры ячейки в исходных единицах, число пиков, их положения и вектор относительных высот. Для пакета объектов списки пиков и атомов имеют переменную длину. В примере оставлены только карты с принятыми пиками. Чтобы включить пустые детекции, передайте require_peaks=False.
+
+```python
+from training_data import PowderDataset
+
+train = PowderDataset('results', split='train', require_peaks=True, with_profiles=True)
+sample = train[0]
+print(sample['record_key'], sample['cell_A_deg'])
+print(sample['target'].shape, sample['peak_count'], sample['peak_height_ratio'])
+```
+
+Контроль MnO доступен по split='control'. Канал I_magnetic выделяет магнитную составляющую пяти подтверждённых фаз. Структурные параметры и измеренные пиковые характеристики хранятся отдельно, поэтому эксперимент с генерацией только по структуре может использовать поля condition и cell_A_deg как входы.
