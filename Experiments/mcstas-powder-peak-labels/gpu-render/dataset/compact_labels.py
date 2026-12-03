@@ -20,9 +20,10 @@ def write_npz(path, **arrays):
     temp.replace(path)
 
 
-def build(dataset, out):
+def build(dataset, out, conditions=None):
     manifest=json.loads((dataset/'manifest.json').read_bytes())
-    conditions=load_conditions()
+    if conditions is None:
+        conditions=load_conditions()
     out.mkdir(exist_ok=True,parents=True)
     d,bins=geometry((512,512),bin_centers=True)
     valid=np.isfinite(d)&(d<=7.5)
@@ -57,14 +58,15 @@ def build(dataset, out):
                             peaks[field].append(values)
                         offsets.append(offsets[-1]+count)
         print(shard['file'],len(records),flush=True)
-    assert len({k for k,ch in records})==len(conditions)==10005 and len(records)==10010
+    assert {k for k,ch in records if ch=='I'}==set(conditions)
+    assert len(set(records))==len(records) and len(conditions)==manifest['records']
     write_npz(out/'shape-bank.npz',record_key=np.array([k for k,ch in records]),
               channel=np.array([ch for k,ch in records]),pixel_bin=pixel_bin,shape=np.stack(shapes),
               d_A=CENTERS,peak_offsets=np.array(offsets,dtype=np.int32),
               **{name:np.concatenate(rows) for name,rows in peaks.items()})
     write_npz(out/'raw-profiles.npz',I_sum=np.stack(profiles))
     paths=[out/'shape-bank.npz',out/'raw-profiles.npz']
-    info=dict(maps=10005,profiles=len(records),verified_target_pixels=len(records)*512*512,
+    info=dict(maps=len(conditions),profiles=len(records),verified_target_pixels=len(records)*512*512,
               files={path.name:{'sha256':file_sha(path),'bytes':path.stat().st_size} for path in paths},
               parent_index_sha256=manifest['index_sha256'])
     (out/'compact.json').write_text(json.dumps(info,indent=2),encoding='utf-8')

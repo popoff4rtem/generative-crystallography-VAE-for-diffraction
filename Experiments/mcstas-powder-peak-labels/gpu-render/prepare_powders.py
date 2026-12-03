@@ -13,12 +13,12 @@ import tarfile
 import tempfile
 
 import gemmi
-import NCrystal
 import numpy as np
 
 
 @lru_cache(maxsize=None)
 def neutron_data(element):
+    import NCrystal
     try:
         data = NCrystal.atomDB(element)
     except NCrystal.NCBadInput as err:
