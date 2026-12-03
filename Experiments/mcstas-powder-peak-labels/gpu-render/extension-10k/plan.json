@@ -1,0 +1,26 @@
+{
+  "files": {
+    "run_extension.py": "9e43e094310912461d074d4f1ba21c61aab4467d7ff77fb92089a58d8a356f57",
+    "prepare_powders.py": "ba93f4322b94f2d3ca99f960036b2ee1d375c949cd1f336c7b46597a785f5e4c",
+    "structures.jsonl.gz": "6d6c61c59c883db6cc7a4f16da34459939f3d8dd68fedaf28043b22407306c96",
+    "neutron-constants.json": "0a03dfccdac4bd3f125fc3c1e5b21ac05ec134290c4bbdbc57105b7092bc4686",
+    "powder.cu": "63356c4b9a866f23802d485dc9da7b90718edc24d882fe340b4a970e37071a73",
+    "cuda_backend.py": "f5eddcdb636627af020b61c3e0ee049a595a47eb594a006bf0152c81373f7840",
+    "physics.py": "eba6706ed19dc91bb350c8c67b3fae481c6f89ea8dd441116ae3ed5f8c7fd54d",
+    "run_native.py": "fb4ad718c3df7d4ac1b530f077002fd72617662ecc15ca1c82641bec35df9c99",
+    "label_dataset.py": "a68151a87c0e958ced0f4b20ce5eb850c840ff5f2c80e7665e3ddc0ce0615752",
+    "peak_shapes.py": "9b8c016e0a0ba3988f976f3a625a69c51360e0ebf6d7a2e1039ce076a0c4bab1",
+    "d_intervals.py": "f272b67a82b33f280e4d87c42bbc15bf19f81bdf760ded88cc37320df34fc169",
+    "conditions.jsonl.gz": "cfdc79841668289b1978ba133577cd91314b925ccd014fa3053a00420d10bcec"
+  },
+  "beams": {
+    "715000": "09fe59909198ad642a9b30cdbc31c1b09c1eedac13addc3e978e6865e11d3d29",
+    "715001": "cdb5410ec0910d9f8795b43f9e13378684e2eb0ca6cc2d12ac591845dd893314",
+    "715002": "59d54a057d7eb3d4038bbcf2d3bb2314dc88564fab0ec35c29d23d9e5796560a",
+    "715003": "a45023d676917f45067cfabdbc3b8595fce79c91b7cacc458af2542458fd9e3d",
+    "715004": "ea10c57050f8a89abe1e4577162ac2dc686898d590bdde469e8cacf24c67d479"
+  },
+  "ncount_per_beam": 150000000,
+  "split": 16,
+  "device": "NVIDIA GeForce RTX 4070"
+}

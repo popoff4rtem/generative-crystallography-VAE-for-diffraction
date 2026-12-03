@@ -1,0 +1,1179 @@
+{
+  "records": 20005,
+  "added": 10000,
+  "profiles": 20010,
+  "peak_count": 213652,
+  "added_peaks": 106689,
+  "added_zero": 838,
+  "zero_peak_records": 1605,
+  "added_median": 12.0,
+  "splits": {
+    "control": 1,
+    "test": 2035,
+    "train": 15955,
+    "validation": 2014
+  },
+  "shards": [
+    {
+      "file": "control-0000.tar",
+      "bytes": 1812480,
+      "sha256": "231dc1217f681592c4da9e169a4fc0086d992721798f9b40a8bd2c4f43ecaed0",
+      "records": 1,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/control-0000.tar"
+    },
+    {
+      "file": "ordered-0000.tar",
+      "bytes": 13137920,
+      "sha256": "1ece15b687c9df84ae2760d13ab34180aa1cd1c782ca4c6c96ae84e941d3b8e8",
+      "records": 5,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/ordered-0000.tar"
+    },
+    {
+      "file": "supplement-0000.tar",
+      "bytes": 52060160,
+      "sha256": "afdfc9500475bd874159910f0412ac770a20aa43810db398c5e5497e35a8b2fb",
+      "records": 31,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/supplement-0000.tar"
+    },
+    {
+      "file": "supplement-0001.tar",
+      "bytes": 70543360,
+      "sha256": "30cbd01692b947f68f4332b7327b0c6bdbc0c86c17649b25198d8b4f42807040",
+      "records": 44,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/supplement-0001.tar"
+    },
+    {
+      "file": "supplement-0002.tar",
+      "bytes": 49520640,
+      "sha256": "2019636643cf5d722b80ea5f90eac264d52951d889a76cf73b2ffdd5dc006050",
+      "records": 30,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/supplement-0002.tar"
+    },
+    {
+      "file": "supplement-0003.tar",
+      "bytes": 48506880,
+      "sha256": "5e2720ca14e1fc711d3727ec76ba11916e16f8532d3a08ce0636b6bf419b1191",
+      "records": 29,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/supplement-0003.tar"
+    },
+    {
+      "file": "main-0000.tar",
+      "bytes": 210800640,
+      "sha256": "e32c8be98e58c4be058968fa9a3a8bb02ecceaeb5b74c5a8e02294bc8cfb8c6f",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0000.tar"
+    },
+    {
+      "file": "main-0001.tar",
+      "bytes": 209008640,
+      "sha256": "4ca526f1dae5ae42413abc71f481942ad60ae2dd2545209b44f7780bf2b2d749",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0001.tar"
+    },
+    {
+      "file": "main-0002.tar",
+      "bytes": 202485760,
+      "sha256": "afe43cfeaac8bef8d8d0e25f704a400c916c4b6d5a49450063d764523c7c47b1",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0002.tar"
+    },
+    {
+      "file": "main-0003.tar",
+      "bytes": 210124800,
+      "sha256": "b0ef26df8dd4676a447948d485635dc00f630b202a372ad4acd9bb25c03fced8",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0003.tar"
+    },
+    {
+      "file": "main-0004.tar",
+      "bytes": 208384000,
+      "sha256": "7f442ee1c0b570efbab3a7460f2f3e6ec50d7fbbcff2f7f5492d6494d4659c7c",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0004.tar"
+    },
+    {
+      "file": "main-0005.tar",
+      "bytes": 197877760,
+      "sha256": "50bc64dee9f24fc86c5c5b2225e9a5d01ffac769b273fa2d97155ae8da9b4bf0",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0005.tar"
+    },
+    {
+      "file": "main-0006.tar",
+      "bytes": 205434880,
+      "sha256": "f14010d7a4f28e2573e3c696464c083ea4c915026b3d21410524d09d464cb5d8",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0006.tar"
+    },
+    {
+      "file": "main-0007.tar",
+      "bytes": 206069760,
+      "sha256": "a6b5446243d74137b432d597f0d0884f5407ba3e84132abf3bebb2a7d3c18264",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0007.tar"
+    },
+    {
+      "file": "main-0008.tar",
+      "bytes": 199249920,
+      "sha256": "90df490dd49f343ca541ca79d7f8d861c6d1f2a68b712b599f2316fe86f708e0",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0008.tar"
+    },
+    {
+      "file": "main-0009.tar",
+      "bytes": 206325760,
+      "sha256": "3234aab1c849c8c8fd024051c4158e73cc5e8e4d1581ac8998344edd629292c3",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0009.tar"
+    },
+    {
+      "file": "main-0010.tar",
+      "bytes": 201379840,
+      "sha256": "e6d7db1a2dfb47223918efa1eb0c796401bf1d02222c016b13d9e79829bdb47a",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0010.tar"
+    },
+    {
+      "file": "main-0011.tar",
+      "bytes": 204318720,
+      "sha256": "5c4b271d12e6966e088fab1badc10f648e40d4fbd60cdf660087c8d6fcc170bb",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0011.tar"
+    },
+    {
+      "file": "main-0012.tar",
+      "bytes": 213350400,
+      "sha256": "a45e946f18295d28d7a3c8259556360267b4912feb81c224719c950ec6cb2078",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0012.tar"
+    },
+    {
+      "file": "main-0013.tar",
+      "bytes": 205230080,
+      "sha256": "e6e8d848c4d9f7512856828168033dfbf889d23e5888b9251d76d75cbb820c1f",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0013.tar"
+    },
+    {
+      "file": "main-0014.tar",
+      "bytes": 205475840,
+      "sha256": "397504b1834d76a96e49f9aa6dd57c205d80e978c9acf4021d7f5b7c5f64835f",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0014.tar"
+    },
+    {
+      "file": "main-0015.tar",
+      "bytes": 199045120,
+      "sha256": "d41296c21fbc70f38fe72470ff9e8b709d4e492347071559b489605239e02fd1",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0015.tar"
+    },
+    {
+      "file": "main-0016.tar",
+      "bytes": 206489600,
+      "sha256": "eedd384ffeaf3050c48bcefa9b0c92acf87747ef981a3f8abdb64100d05235d4",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0016.tar"
+    },
+    {
+      "file": "main-0017.tar",
+      "bytes": 203591680,
+      "sha256": "9575c5208db74020b1c115c15cf466434587226476dca3380aeab8dee02deda1",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0017.tar"
+    },
+    {
+      "file": "main-0018.tar",
+      "bytes": 202147840,
+      "sha256": "2de7906652d3d01170f007012e78b5c9b86afbd7de2a6398bd31645b643c0fa3",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0018.tar"
+    },
+    {
+      "file": "main-0019.tar",
+      "bytes": 63662080,
+      "sha256": "a80416a71a26cf7583ce12d213d99d13e1c523c59d8fb2c7250a3feac1a43cc8",
+      "records": 41,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0019.tar"
+    },
+    {
+      "file": "main-0020.tar",
+      "bytes": 202987520,
+      "sha256": "aa37b3600d69c6f7915e0004c767ef3ab4881142f8f40fafb3fdafab9dad3ef5",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0020.tar"
+    },
+    {
+      "file": "main-0021.tar",
+      "bytes": 207575040,
+      "sha256": "77e9fc8dbf1d6cc2d8b80e098d6d3a0bc74e68c90eaba4e599a974764286c5df",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0021.tar"
+    },
+    {
+      "file": "main-0022.tar",
+      "bytes": 204687360,
+      "sha256": "189b56e12ad72147e599877d0ceb22e3210444c50892ec1f010126e79fb695c4",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0022.tar"
+    },
+    {
+      "file": "main-0023.tar",
+      "bytes": 211537920,
+      "sha256": "b617f500234e64ac2d41d7a2bb0e31e336e28cd32b8f463a3c70c546e7cd38b7",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0023.tar"
+    },
+    {
+      "file": "main-0024.tar",
+      "bytes": 196352000,
+      "sha256": "2e4d51175f6e012a2eb2261378b2642be7fb7af0a508480a9a56ebaf3d7b8532",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0024.tar"
+    },
+    {
+      "file": "main-0025.tar",
+      "bytes": 192747520,
+      "sha256": "bbef1f473bd84754354df7bf0be71a007a84d992791c27ad7b4b57762986dba1",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0025.tar"
+    },
+    {
+      "file": "main-0026.tar",
+      "bytes": 200960000,
+      "sha256": "61b5e2c516a0b07d0f0cbaf51b84934a5cdec60356b37c1a08a7d4c714258350",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0026.tar"
+    },
+    {
+      "file": "main-0027.tar",
+      "bytes": 209623040,
+      "sha256": "7d88858c282ee6b0fe98701b516fd3b87b586c93f34520c27296f3886b24d2aa",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0027.tar"
+    },
+    {
+      "file": "main-0028.tar",
+      "bytes": 199342080,
+      "sha256": "b28b6a14715933d2434cfcc579919c31c4f25c598d0ec971c15960ac7f150fd8",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0028.tar"
+    },
+    {
+      "file": "main-0029.tar",
+      "bytes": 197437440,
+      "sha256": "1bb3e05cf917ff131b4e6970c1552aaac37c2188b8fb24a57a26094cc050d88a",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0029.tar"
+    },
+    {
+      "file": "main-0030.tar",
+      "bytes": 208486400,
+      "sha256": "97b9228d1c05bb7236668cded13bcc62c99b95029865a68ede0bbc4b341b8a2b",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0030.tar"
+    },
+    {
+      "file": "main-0031.tar",
+      "bytes": 194590720,
+      "sha256": "696bca92e61b70665b8d8dd2b2e34c380e9f7531e96550aac8fb6a19823fa822",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0031.tar"
+    },
+    {
+      "file": "main-0032.tar",
+      "bytes": 198144000,
+      "sha256": "86c6deff038b40c3ed2d122e5b4db17a32815d55b928e8ef2ec18e5bd2194e66",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0032.tar"
+    },
+    {
+      "file": "main-0033.tar",
+      "bytes": 206499840,
+      "sha256": "7e18b4d62a87496bfd769a3e861b5ea7d7e2d9a47d58351e570e5cb3d27bb983",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0033.tar"
+    },
+    {
+      "file": "main-0034.tar",
+      "bytes": 197775360,
+      "sha256": "391992a877f3e44653364d4fe3af7312cf6127574c0c45df7404a84021d71e61",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0034.tar"
+    },
+    {
+      "file": "main-0035.tar",
+      "bytes": 217210880,
+      "sha256": "62fe1e9a59dbbcfdfc22eb86bf093ae56d53bbd14eb28c88a41c233f4b3b2f66",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0035.tar"
+    },
+    {
+      "file": "main-0036.tar",
+      "bytes": 199249920,
+      "sha256": "81fcad443cb2cadf2a9b3ea572dce0ec80d6e149e7c2596f3c95206a5acdc819",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0036.tar"
+    },
+    {
+      "file": "main-0037.tar",
+      "bytes": 213217280,
+      "sha256": "9b7fb01c4837084658e981eea236f3e8150c50c6551e2b2431366fcf19b1a273",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0037.tar"
+    },
+    {
+      "file": "main-0038.tar",
+      "bytes": 212664320,
+      "sha256": "41dcbee22621cd19499ade7881a9ce56e4e365f62532bcfc83c5139cb6b790ea",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0038.tar"
+    },
+    {
+      "file": "main-0039.tar",
+      "bytes": 118886400,
+      "sha256": "0e6e9346bbb3daf86d42f0776d0706a9254aee42e8653e036b314ef1624d182d",
+      "records": 75,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0039.tar"
+    },
+    {
+      "file": "main-0040.tar",
+      "bytes": 203909120,
+      "sha256": "4b33ec024ba7628f478a909f2285263cf98bf7b08a65bcd46720a28fb21fbb54",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0040.tar"
+    },
+    {
+      "file": "main-0041.tar",
+      "bytes": 210022400,
+      "sha256": "b3929fbf2ae398b9c957c503075525632e34ae668a052316de3f33cdc84d7954",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0041.tar"
+    },
+    {
+      "file": "main-0042.tar",
+      "bytes": 215664640,
+      "sha256": "b11421fe3351327193453b308325d0e994d7b7a1206b6f958ff80320498a5dfa",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0042.tar"
+    },
+    {
+      "file": "main-0043.tar",
+      "bytes": 207984640,
+      "sha256": "23a8f2d46302d841e3ef333c5c7eae6a0063d3a1d84c3045028bc1143f122151",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0043.tar"
+    },
+    {
+      "file": "main-0044.tar",
+      "bytes": 199792640,
+      "sha256": "c7b4af6bf3fca3ddbd20853839153ef9b21ab76039b8d76c68066360455f97e7",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0044.tar"
+    },
+    {
+      "file": "main-0045.tar",
+      "bytes": 199475200,
+      "sha256": "70625c4771ba0df030ef0f212afedebf2ee0a2949321dfe5e9105525aeab9e24",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0045.tar"
+    },
+    {
+      "file": "main-0046.tar",
+      "bytes": 207032320,
+      "sha256": "ef55c9c9ad593c50f8e5774339123f461b10be20353a37453bd17c3c62817ded",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0046.tar"
+    },
+    {
+      "file": "main-0047.tar",
+      "bytes": 200335360,
+      "sha256": "763f17b6224273eedfda6365144a50e690d845f123318e364b072453afe35af3",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0047.tar"
+    },
+    {
+      "file": "main-0048.tar",
+      "bytes": 209592320,
+      "sha256": "1d75bf3310bccfb68bf489d64f5fc88e6b892c3fa09dad85115cfbf0215373ed",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0048.tar"
+    },
+    {
+      "file": "main-0049.tar",
+      "bytes": 206315520,
+      "sha256": "b9107dd81a6985e280a02fea75feef38597e5e2acaa3ea33d7a47d8aeea7b884",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0049.tar"
+    },
+    {
+      "file": "main-0050.tar",
+      "bytes": 207124480,
+      "sha256": "218a3777610c07e46c85304f6cf2f45a9160867349ff140cf12fbee4aa92fe8c",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0050.tar"
+    },
+    {
+      "file": "main-0051.tar",
+      "bytes": 203243520,
+      "sha256": "8fe808d918f4ecd983d91bbb4bb625a78de38022a8dc34d369d713c23898976c",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0051.tar"
+    },
+    {
+      "file": "main-0052.tar",
+      "bytes": 211005440,
+      "sha256": "d9e5bdbaa5400b74cb5b8d6b41d095ad1f0f58582d1eef13c79b30e25adbd914",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0052.tar"
+    },
+    {
+      "file": "main-0053.tar",
+      "bytes": 205762560,
+      "sha256": "430c367175ea5a91a56696adb6ec5cc51861b66ce7974a0be75cffa2829d80f5",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0053.tar"
+    },
+    {
+      "file": "main-0054.tar",
+      "bytes": 204707840,
+      "sha256": "3188c7e013301536495da4a6dfe46d7c8728be08961ef4e9bca1aa3f8d806e1b",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0054.tar"
+    },
+    {
+      "file": "main-0055.tar",
+      "bytes": 205158400,
+      "sha256": "d6b9230300baeb6c7db41ad0d4ccb2698c44b045849c993b7b33f0912dff8bcf",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0055.tar"
+    },
+    {
+      "file": "main-0056.tar",
+      "bytes": 201840640,
+      "sha256": "d5c4ee518f0a7dacd9e61695815e22fbad395b69121534f0d223e624024c2bbd",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0056.tar"
+    },
+    {
+      "file": "main-0057.tar",
+      "bytes": 214159360,
+      "sha256": "7a9bdcbd743d82a188a722f149205f9f71b16efe2c36e7499cb6fb4ec8ca6d18",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0057.tar"
+    },
+    {
+      "file": "main-0058.tar",
+      "bytes": 204646400,
+      "sha256": "bef47a6a5986b5549b269ae85b1471f2dace6ea0d1b8a19f383ca1ab66612699",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0058.tar"
+    },
+    {
+      "file": "main-0059.tar",
+      "bytes": 19855360,
+      "sha256": "06e545e6c9701f10913a548b35b37295ce10fae022b728425f1ad2eae8dc35ed",
+      "records": 12,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0059.tar"
+    },
+    {
+      "file": "main-0060.tar",
+      "bytes": 196556800,
+      "sha256": "9adca2f6a6426ce84a77f77e86b320e4dd01b6956310cb46e981f70f7980ab38",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0060.tar"
+    },
+    {
+      "file": "main-0061.tar",
+      "bytes": 208168960,
+      "sha256": "47a93fa0b45f96208093ebad02910be61bba3486e796684b035ff9f1e7e86bc9",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0061.tar"
+    },
+    {
+      "file": "main-0062.tar",
+      "bytes": 205506560,
+      "sha256": "ea81e77baf19fbaee773cb775bf5328362677e1207733a0c7b331e206b54c3bf",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0062.tar"
+    },
+    {
+      "file": "main-0063.tar",
+      "bytes": 201021440,
+      "sha256": "0dd675aa4e970f82dca8539cf70d52938e7b348fc15fc6949cc2281cc9fe2e50",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0063.tar"
+    },
+    {
+      "file": "main-0064.tar",
+      "bytes": 206295040,
+      "sha256": "7fafe964a3e54eed6e987b7d2e6cdce3f574d7be4c7efd7b2f0d21a0bb721956",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0064.tar"
+    },
+    {
+      "file": "main-0065.tar",
+      "bytes": 205987840,
+      "sha256": "f1db27173ecdc133ad526baab86cfb52a271e12e3e0e3854228be2ca3a2b76fd",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0065.tar"
+    },
+    {
+      "file": "main-0066.tar",
+      "bytes": 210513920,
+      "sha256": "96bbd47cf908ceb2124199d6fa755b50d3847039591b2cbf089eddfd1414ee4a",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0066.tar"
+    },
+    {
+      "file": "main-0067.tar",
+      "bytes": 206899200,
+      "sha256": "3d5dfe2146a95cc35434d087c7291a17718d8d14a08ac886491c9c76a17a7ff6",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0067.tar"
+    },
+    {
+      "file": "main-0068.tar",
+      "bytes": 201492480,
+      "sha256": "098fd5e68e6cc8696e05e6c49a1d2de8ebafec4c564579146c73c603a4c76956",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0068.tar"
+    },
+    {
+      "file": "main-0069.tar",
+      "bytes": 198881280,
+      "sha256": "5912c5a6d52a771bb102243eef9dadc28adeaf45ec97cdcb17add7557f9fc418",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0069.tar"
+    },
+    {
+      "file": "main-0070.tar",
+      "bytes": 209285120,
+      "sha256": "4c8690ca224e404d6a1f892f98840814bab577a78113a5a78d90233927b51268",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0070.tar"
+    },
+    {
+      "file": "main-0071.tar",
+      "bytes": 215705600,
+      "sha256": "8101aa530cd48745d36ab4dae783e22d5bd2db7f2168397b31b50eabe0988e91",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0071.tar"
+    },
+    {
+      "file": "main-0072.tar",
+      "bytes": 207349760,
+      "sha256": "46e45f48ec355b707a39af70f923eeba6ed19fb070c8ef6be77b818b5f492da1",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0072.tar"
+    },
+    {
+      "file": "main-0073.tar",
+      "bytes": 204021760,
+      "sha256": "f77234ce14173ec9b5031f83719021ca87d8238bcc8270e7fc70d5589a6d4ac8",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0073.tar"
+    },
+    {
+      "file": "main-0074.tar",
+      "bytes": 211292160,
+      "sha256": "f24ca465e5a03eb6d724386d736578f388f6f1c4e56f038ee1d6a1b6920939af",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0074.tar"
+    },
+    {
+      "file": "main-0075.tar",
+      "bytes": 206479360,
+      "sha256": "f4553d1c5d214b9305362fff310fd68f20ec92b5a37038cbab75da0bac552d0c",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0075.tar"
+    },
+    {
+      "file": "main-0076.tar",
+      "bytes": 214497280,
+      "sha256": "088168125d4b8d6a8d1d1e46632b24ab69c9059b79865b074c6ff3e85816a793",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0076.tar"
+    },
+    {
+      "file": "main-0077.tar",
+      "bytes": 206366720,
+      "sha256": "120a14a67b81d8354cad45401c2ee8671642d3435c40dc3dd52e0e705ed1e9dd",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0077.tar"
+    },
+    {
+      "file": "main-0078.tar",
+      "bytes": 210995200,
+      "sha256": "1559cfb29ccdbc1ea512d3777c77aa823bdd8285b0fcd333e21d6ec9f0287a8d",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0078.tar"
+    },
+    {
+      "file": "main-0079.tar",
+      "bytes": 14919680,
+      "sha256": "dfad04c4fe1074a2b697fee91d6d56544ebb12915a35c047da74e835b7c28695",
+      "records": 9,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v1/main-0079.tar"
+    },
+    {
+      "file": "ext-0000.tar",
+      "bytes": 198973440,
+      "sha256": "abe3fbd687869fa18b7784b859d44b281e11fa97d542d23a883efc35392a15b0",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0000.tar"
+    },
+    {
+      "file": "ext-0001.tar",
+      "bytes": 201226240,
+      "sha256": "9a10906379bfec70f7da65a6c6c414bb4d754ba6f5e1ab4578511d89ac761562",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0001.tar"
+    },
+    {
+      "file": "ext-0002.tar",
+      "bytes": 201420800,
+      "sha256": "10c50568f43377497a006fe06d0e20da6454eecfcc564966566e8fa772ff726d",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0002.tar"
+    },
+    {
+      "file": "ext-0003.tar",
+      "bytes": 207462400,
+      "sha256": "ff0731daf3da8ec4af5ea70067f1c1176862a862a046dd475fad38a473a97302",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0003.tar"
+    },
+    {
+      "file": "ext-0004.tar",
+      "bytes": 210360320,
+      "sha256": "00404db48396b6ab8ff45587804d12a82930d5d79cbdec629ddcaf4de17b5b1d",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0004.tar"
+    },
+    {
+      "file": "ext-0005.tar",
+      "bytes": 207687680,
+      "sha256": "f6098f82ac90802d159cffbc8b10573a17c4a59a21fe3a1a0845b25bd3f50d5b",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0005.tar"
+    },
+    {
+      "file": "ext-0006.tar",
+      "bytes": 199843840,
+      "sha256": "8e8a24a16271cdc76a712b4a1036830af8de195d0317e4eb69eb41249df2a660",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0006.tar"
+    },
+    {
+      "file": "ext-0007.tar",
+      "bytes": 210954240,
+      "sha256": "cc9428cc97b7dea4bb89ffc6f173bbecd941c4c7c3263a2d849a817ebbc27763",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0007.tar"
+    },
+    {
+      "file": "ext-0008.tar",
+      "bytes": 200448000,
+      "sha256": "cd5cc5e240fd019cb56fce1b6ca6a5e828099f2ed608648b7dab2f99f1ad2fb5",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0008.tar"
+    },
+    {
+      "file": "ext-0009.tar",
+      "bytes": 204113920,
+      "sha256": "876e8ba9fc2c48ebb35ab3070f002cb55223dd3f45487c3bc775d30ccaecdea8",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0009.tar"
+    },
+    {
+      "file": "ext-0010.tar",
+      "bytes": 200181760,
+      "sha256": "0ac593c539a5e433b3d9f9fca4ba9d37d41c454aa894c186618ee1cb62aa36cf",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0010.tar"
+    },
+    {
+      "file": "ext-0011.tar",
+      "bytes": 202240000,
+      "sha256": "687e1a747c890c7298ac8b12f3307d948a78d0785eff2b7101e9ce8b96a8416a",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0011.tar"
+    },
+    {
+      "file": "ext-0012.tar",
+      "bytes": 211179520,
+      "sha256": "0f4a813581397361b4ac348a9a6cb1cc1f044a6371906757dcb3e24961de99df",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0012.tar"
+    },
+    {
+      "file": "ext-0013.tar",
+      "bytes": 214446080,
+      "sha256": "93ef6a1b46a64a05d87e1ec4cc726b72e7e5f1d0852420e76346b44ca07c14cf",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0013.tar"
+    },
+    {
+      "file": "ext-0014.tar",
+      "bytes": 202813440,
+      "sha256": "7155cdd4fa4810ff722bca48ab2b79691f5aba9d67df8bfcb8a09663da309699",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0014.tar"
+    },
+    {
+      "file": "ext-0015.tar",
+      "bytes": 197611520,
+      "sha256": "7f940415c5186ac92aef640ffc76d6fbb98e5d63bfbe6eeac3d151afa673ce29",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0015.tar"
+    },
+    {
+      "file": "ext-0016.tar",
+      "bytes": 200540160,
+      "sha256": "0d7d87c053f6aaf8ec825ef1df099d1ae08649b4817a5751b3a9ce73e552a81a",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0016.tar"
+    },
+    {
+      "file": "ext-0017.tar",
+      "bytes": 211179520,
+      "sha256": "033babe10d485ae2cf3ece97dc2302a8e8ddc987a503b149862d77b0a44fb778",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0017.tar"
+    },
+    {
+      "file": "ext-0018.tar",
+      "bytes": 212572160,
+      "sha256": "3f46cccf7864fa3edd22f403457402984d4076bbd2e13eaa01890a8ae7cabac8",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0018.tar"
+    },
+    {
+      "file": "ext-0019.tar",
+      "bytes": 198574080,
+      "sha256": "9a036af16773afc34d092a6b18030cb5ba0f1b59e0256b453ee9eef8a4e3ed07",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0019.tar"
+    },
+    {
+      "file": "ext-0020.tar",
+      "bytes": 215152640,
+      "sha256": "7c19198c70224c243a1c874f447ccebd92e0a247ba3cdb5f8c27d53076e3aab3",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0020.tar"
+    },
+    {
+      "file": "ext-0021.tar",
+      "bytes": 204902400,
+      "sha256": "f3dbb1878682b79d370adda8cedc0cb1b0c313b34a81f61212b7c1462de12929",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0021.tar"
+    },
+    {
+      "file": "ext-0022.tar",
+      "bytes": 203151360,
+      "sha256": "eb871c75fc1e53e9fa1c562373a0df3d981cf51294ac9fb5c9497edc5ded3a96",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0022.tar"
+    },
+    {
+      "file": "ext-0023.tar",
+      "bytes": 203991040,
+      "sha256": "ce64f1b0a20e785e4b7e1537cbfeac91a53a080bab5812ed47c49b29e9056462",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0023.tar"
+    },
+    {
+      "file": "ext-0024.tar",
+      "bytes": 200181760,
+      "sha256": "b00d5ece77afe888607ec69412714d9be06c30c58fa0c6379a127132dc5ab8c9",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0024.tar"
+    },
+    {
+      "file": "ext-0025.tar",
+      "bytes": 207800320,
+      "sha256": "bce9fc5c97a7f2586d8c6b6576f536ffce47882c473abb19684bdeba2cb5e5ab",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0025.tar"
+    },
+    {
+      "file": "ext-0026.tar",
+      "bytes": 207247360,
+      "sha256": "1d795b8459fe6c41b9ae2e67416aef33ad22ac6ac440b08b99a86644adde8a6c",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0026.tar"
+    },
+    {
+      "file": "ext-0027.tar",
+      "bytes": 203755520,
+      "sha256": "b0bcc7ee4d91a5ec75fe312474643e1a456bfa2e3cfb973966aa9d8eea40c673",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0027.tar"
+    },
+    {
+      "file": "ext-0028.tar",
+      "bytes": 204216320,
+      "sha256": "e0e44db701a6984d41772f65d45936f9910257cdfe2dae6ea95d7cf80a89bf01",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0028.tar"
+    },
+    {
+      "file": "ext-0029.tar",
+      "bytes": 200120320,
+      "sha256": "16bc4935db89aa267cf14c7670e67d3cc964035e1f62989566d2b337875d15e9",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0029.tar"
+    },
+    {
+      "file": "ext-0030.tar",
+      "bytes": 200355840,
+      "sha256": "93c47d3412b621f95342a2e1f8129f4536fecb65d51c01e1edd2e9e4feddb09f",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0030.tar"
+    },
+    {
+      "file": "ext-0031.tar",
+      "bytes": 201973760,
+      "sha256": "eec6a28524c46294373a9a4418fefb4af3959643677b21a56e7cc081d86380ef",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0031.tar"
+    },
+    {
+      "file": "ext-0032.tar",
+      "bytes": 203653120,
+      "sha256": "8444e4dfc3f39b158bed87e16691082d56c6444d740f7d3989c0289262bebc51",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0032.tar"
+    },
+    {
+      "file": "ext-0033.tar",
+      "bytes": 207626240,
+      "sha256": "8827afc47a7642152078360b3b557664b5240dfed50362d9bce84ad6318bae25",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0033.tar"
+    },
+    {
+      "file": "ext-0034.tar",
+      "bytes": 201932800,
+      "sha256": "3c0c63770361acfeeb314c20cf7ddd7487d26039a50ddb72cb256e900d6d59ab",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0034.tar"
+    },
+    {
+      "file": "ext-0035.tar",
+      "bytes": 215449600,
+      "sha256": "77f5a3a0f4808feddb0bfc430ec630897140c7f7007d19fcac154e4e7576209d",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0035.tar"
+    },
+    {
+      "file": "ext-0036.tar",
+      "bytes": 217047040,
+      "sha256": "4e97ee502d415c5ddf62501ecdc544ad58a125a7e5d7cb2a6725d77755bf6deb",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0036.tar"
+    },
+    {
+      "file": "ext-0037.tar",
+      "bytes": 204103680,
+      "sha256": "c9d6a14f23ea96a6c8b122d341b38c3f363f75e2f1d7d81eabf21397774224b6",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0037.tar"
+    },
+    {
+      "file": "ext-0038.tar",
+      "bytes": 201000960,
+      "sha256": "266e17195efec67789285d3e93d70483ac1a204f91ad5671c9a77a8cd7e939e7",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0038.tar"
+    },
+    {
+      "file": "ext-0039.tar",
+      "bytes": 199905280,
+      "sha256": "4a1f90c3d8bfddedb70df94618aa735870168f11cc973664bd82137be9d43163",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0039.tar"
+    },
+    {
+      "file": "ext-0040.tar",
+      "bytes": 205363200,
+      "sha256": "cb11f4acd9bd529a477cbd8d5efc258e9d7ab02e17f2794547f2948d572dfa1e",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0040.tar"
+    },
+    {
+      "file": "ext-0041.tar",
+      "bytes": 201461760,
+      "sha256": "771ee07fa486845238f3229c1d01305b5a64b3fbcf74abc8e6252055c0804b18",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0041.tar"
+    },
+    {
+      "file": "ext-0042.tar",
+      "bytes": 198830080,
+      "sha256": "3190b4ae4796d38adf4c6a8b3df462d4cb50cc0ad39dcf3ad540b678132a2915",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0042.tar"
+    },
+    {
+      "file": "ext-0043.tar",
+      "bytes": 197836800,
+      "sha256": "8d6b21725c54b6937c870ca6fadaea9e61758282cb033fac18bfcf71756c16b3",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0043.tar"
+    },
+    {
+      "file": "ext-0044.tar",
+      "bytes": 215132160,
+      "sha256": "61be66a34a46597a025107053de498b6d30bed7f9ad3db24992b9b711ca11b20",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0044.tar"
+    },
+    {
+      "file": "ext-0045.tar",
+      "bytes": 204800000,
+      "sha256": "774e20b48edd19484a99e04a875430393c99236d5fc777c2edd1a46f5e2d4707",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0045.tar"
+    },
+    {
+      "file": "ext-0046.tar",
+      "bytes": 208773120,
+      "sha256": "69058db4d43ba073804954aca4185cdeaa55c52a5134db95084b885f28042cdd",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0046.tar"
+    },
+    {
+      "file": "ext-0047.tar",
+      "bytes": 205209600,
+      "sha256": "6fa7de56bcaaf2b664d22af9f430577c5f22287448bbdd2ab92b3c4e82b543cb",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0047.tar"
+    },
+    {
+      "file": "ext-0048.tar",
+      "bytes": 207052800,
+      "sha256": "d3e8e2d66e0f385f7bb205d52070316e1fa4d9b45496fc6ccc7c110044bc1b5f",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0048.tar"
+    },
+    {
+      "file": "ext-0049.tar",
+      "bytes": 205312000,
+      "sha256": "2cda4b84d962e062d1e26e8049f9f1ed97d4da9e22b9a1d86c598ec75a39b41e",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0049.tar"
+    },
+    {
+      "file": "ext-0050.tar",
+      "bytes": 205752320,
+      "sha256": "b02a22a9d2be6685e4af4f97bf74f45f1e396d20a3af6f60c5bd541a4ed1a209",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0050.tar"
+    },
+    {
+      "file": "ext-0051.tar",
+      "bytes": 207769600,
+      "sha256": "fe146812b64895cfd226bbeb2de086c448c8cbebd45298cff3aceadadcc2b9ed",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0051.tar"
+    },
+    {
+      "file": "ext-0052.tar",
+      "bytes": 199700480,
+      "sha256": "24b22ef34364444c7d1070596b1b5cb54515358550defa3e6b58b529cb0e1f83",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0052.tar"
+    },
+    {
+      "file": "ext-0053.tar",
+      "bytes": 212746240,
+      "sha256": "8573342d247b9136c4943cfa28fc3c8f893e0a052ce9c6a6258cf7f4cf18cda5",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0053.tar"
+    },
+    {
+      "file": "ext-0054.tar",
+      "bytes": 200622080,
+      "sha256": "6ebec1523db71fa3bd3748ee707156e786787e78cc169ac00d2b5fecab3216f0",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0054.tar"
+    },
+    {
+      "file": "ext-0055.tar",
+      "bytes": 203980800,
+      "sha256": "d1c79a1f93fec38fbabd5ed26046a092bbb29ed7bbe15d0eed0d3efd8357c572",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0055.tar"
+    },
+    {
+      "file": "ext-0056.tar",
+      "bytes": 191129600,
+      "sha256": "abc33d7d1712fe9277abb4870fc3e23417427c42c8363a520b9360263a71598b",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0056.tar"
+    },
+    {
+      "file": "ext-0057.tar",
+      "bytes": 211548160,
+      "sha256": "fd00e90e3f71aad49ee07bec6defd2bede0f279a3f36973dac2b91a29738982b",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0057.tar"
+    },
+    {
+      "file": "ext-0058.tar",
+      "bytes": 206417920,
+      "sha256": "4e924179fd21a4b8ec458518f095be6ebd51e72c302c2c2ff7de096a122d00d3",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0058.tar"
+    },
+    {
+      "file": "ext-0059.tar",
+      "bytes": 209489920,
+      "sha256": "cbc54da23946e3ff5c66533024fd954155dc63dff683c6d7d13fa5d365409cef",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0059.tar"
+    },
+    {
+      "file": "ext-0060.tar",
+      "bytes": 200007680,
+      "sha256": "4761de7207634080c76494225d0e56e016864e9f0f527233fd0646b29fcf2d10",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0060.tar"
+    },
+    {
+      "file": "ext-0061.tar",
+      "bytes": 200519680,
+      "sha256": "510dc1c6f7d608f520272bcc51bfb087850e7a983df5df0a5cc7cd5a25b4f3a0",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0061.tar"
+    },
+    {
+      "file": "ext-0062.tar",
+      "bytes": 201594880,
+      "sha256": "9dfc6bd238cb7f9e27fc154c5ae4fb1a7c3bf8bf850cb50297ed7c492e1f20d2",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0062.tar"
+    },
+    {
+      "file": "ext-0063.tar",
+      "bytes": 194846720,
+      "sha256": "959da2dbe76b24654e6a60b60f1070ca40d39401a48ecab27b3d9c4b8ad3ef0d",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0063.tar"
+    },
+    {
+      "file": "ext-0064.tar",
+      "bytes": 207892480,
+      "sha256": "1f402dfe41b63ce1e78a16063ff795acb9ce3dfdc294c6a18d2233b4b2405d49",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0064.tar"
+    },
+    {
+      "file": "ext-0065.tar",
+      "bytes": 209244160,
+      "sha256": "aed62b3a69e74da72493f6a819eae6d22aabe550a4fc91edc535f14a57f69113",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0065.tar"
+    },
+    {
+      "file": "ext-0066.tar",
+      "bytes": 210073600,
+      "sha256": "a95143758df79e6e49c8f6b5c8e470c70086577ec670b30235cc620b7e7e0c13",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0066.tar"
+    },
+    {
+      "file": "ext-0067.tar",
+      "bytes": 203714560,
+      "sha256": "29685120e57f52103cc93bf5e1505444655212630379dcce696e5df60527920f",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0067.tar"
+    },
+    {
+      "file": "ext-0068.tar",
+      "bytes": 206131200,
+      "sha256": "096647671e6d3bf4f12047d6049bd602e32fd0b4366dea96ad51754685fdc38a",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0068.tar"
+    },
+    {
+      "file": "ext-0069.tar",
+      "bytes": 215971840,
+      "sha256": "499c1acca8be357aee774d3a4d8900a6ef961842e763db116009f5b9573a09f4",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0069.tar"
+    },
+    {
+      "file": "ext-0070.tar",
+      "bytes": 205957120,
+      "sha256": "2447fe07bdfd0db1aa26162d4b779e4f8dd464743121a41f2ff57bc5aa492a2d",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0070.tar"
+    },
+    {
+      "file": "ext-0071.tar",
+      "bytes": 207994880,
+      "sha256": "c0f55c1b3f7efffe55d07943c9882413a4ffefe8fd23edf943f1b2fe2ce04dcc",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0071.tar"
+    },
+    {
+      "file": "ext-0072.tar",
+      "bytes": 209520640,
+      "sha256": "4ae3c74241375e6158f7aded3d86dc3d1ea4b638a1abec22d8855cd1683243b7",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0072.tar"
+    },
+    {
+      "file": "ext-0073.tar",
+      "bytes": 208568320,
+      "sha256": "4cdef5323673324bc01122a27c19036fd2cee8974565a414a62717c965d67e21",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0073.tar"
+    },
+    {
+      "file": "ext-0074.tar",
+      "bytes": 201932800,
+      "sha256": "4d04d0cd465067a99277c66137226016a6746c054ff36da9b6c799cecd207a49",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0074.tar"
+    },
+    {
+      "file": "ext-0075.tar",
+      "bytes": 198717440,
+      "sha256": "80740ac0dd61f85fbfa2b8769d98a6a0ccb6cf9536b9b403a948c8569059a9ed",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0075.tar"
+    },
+    {
+      "file": "ext-0076.tar",
+      "bytes": 199802880,
+      "sha256": "13a16a03dbaa1f82ac3efeb7eaf7934bfa2d467cfdd5279ddb10479cd9c2cc45",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0076.tar"
+    },
+    {
+      "file": "ext-0077.tar",
+      "bytes": 210268160,
+      "sha256": "005c22333224046d7493989f69e0b2284dea2f061914555deb685c1186bb96ae",
+      "records": 128,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0077.tar"
+    },
+    {
+      "file": "ext-0078.tar",
+      "bytes": 29419520,
+      "sha256": "96e47026ee84d5c1f92764c993d5a2c1d0d98909ef2dbd789c741d71468fca48",
+      "records": 16,
+      "url": "https://github.com/popoff4rtem/generative-crystallography-VAE-for-diffraction/releases/download/mcstas-powder-512-labeled-v2/ext-0078.tar"
+    }
+  ],
+  "files": {
+    "shape-bank.npz": "d03f3915d207c14164373b6851d1b3dea4c1b47445f9e33a079fcb728ca2a110",
+    "raw-profiles.npz": "06126adfaf16fc6bc33d7112ddc052487ec248986e45035390e6dd03eb05a46c",
+    "conditions.jsonl.gz": "7034c29eb0fd477fd61a79910966f00a15b8c0c8f7422f446b3e8f45e8473382",
+    "index.jsonl.gz": "6d8df9bf6dd89bfd03a60724197f13111d1c8c35c25821d8b5d71ca7d224a195"
+  }
+}
