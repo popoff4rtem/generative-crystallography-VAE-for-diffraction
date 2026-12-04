@@ -1,0 +1,22 @@
+{
+  "train": {
+    "maps": 15955,
+    "empty_maps": 1261,
+    "distinct_physical_cells_at_blank": 1261
+  },
+  "validation": {
+    "maps": 2014,
+    "empty_maps": 155,
+    "distinct_physical_cells_at_blank": 155
+  },
+  "test": {
+    "maps": 2035,
+    "empty_maps": 189,
+    "distinct_physical_cells_at_blank": 189
+  },
+  "control": {
+    "maps": 1,
+    "empty_maps": 0,
+    "distinct_physical_cells_at_blank": 0
+  }
+}

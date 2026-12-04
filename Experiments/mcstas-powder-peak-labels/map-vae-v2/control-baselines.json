@@ -1,0 +1,162 @@
+[
+  {
+    "formula": "CeYTl2",
+    "axis": "a-only",
+    "seed": 4111,
+    "peak_counts": [
+      12,
+      15,
+      16,
+      15,
+      12
+    ],
+    "crossfade": {
+      "psnr": 18.691909790039062,
+      "ssim": 0.8519132137298584
+    },
+    "second_seed": {
+      "psnr": 23.253890991210938,
+      "ssim": 0.9701159596443176
+    }
+  },
+  {
+    "formula": "CeYTl2",
+    "axis": "a-only",
+    "seed": 4112,
+    "peak_counts": [
+      12,
+      15,
+      14,
+      14,
+      12
+    ],
+    "crossfade": {
+      "psnr": 19.53571891784668,
+      "ssim": 0.8598073124885559
+    },
+    "second_seed": {
+      "psnr": 23.253890991210938,
+      "ssim": 0.9701159596443176
+    }
+  },
+  {
+    "formula": "CeYTl2",
+    "axis": "isotropic",
+    "seed": 4111,
+    "peak_counts": [
+      15,
+      15,
+      16,
+      16,
+      17
+    ],
+    "crossfade": {
+      "psnr": 10.992321014404297,
+      "ssim": 0.5085397362709045
+    },
+    "second_seed": {
+      "psnr": 23.888673782348633,
+      "ssim": 0.9769400954246521
+    }
+  },
+  {
+    "formula": "CeYTl2",
+    "axis": "isotropic",
+    "seed": 4112,
+    "peak_counts": [
+      14,
+      15,
+      14,
+      16,
+      18
+    ],
+    "crossfade": {
+      "psnr": 11.027591705322266,
+      "ssim": 0.5149510502815247
+    },
+    "second_seed": {
+      "psnr": 23.888673782348633,
+      "ssim": 0.9769400954246521
+    }
+  },
+  {
+    "formula": "Lu3AlN",
+    "axis": "a-only",
+    "seed": 4111,
+    "peak_counts": [
+      10,
+      11,
+      14,
+      9,
+      11
+    ],
+    "crossfade": {
+      "psnr": 18.801799774169922,
+      "ssim": 0.8248407244682312
+    },
+    "second_seed": {
+      "psnr": 19.614215850830078,
+      "ssim": 0.9343158602714539
+    }
+  },
+  {
+    "formula": "Lu3AlN",
+    "axis": "a-only",
+    "seed": 4112,
+    "peak_counts": [
+      9,
+      12,
+      13,
+      11,
+      10
+    ],
+    "crossfade": {
+      "psnr": 17.863571166992188,
+      "ssim": 0.8274688720703125
+    },
+    "second_seed": {
+      "psnr": 19.614215850830078,
+      "ssim": 0.9343158602714539
+    }
+  },
+  {
+    "formula": "Lu3AlN",
+    "axis": "isotropic",
+    "seed": 4111,
+    "peak_counts": [
+      11,
+      12,
+      14,
+      14,
+      12
+    ],
+    "crossfade": {
+      "psnr": 11.125856399536133,
+      "ssim": 0.525407075881958
+    },
+    "second_seed": {
+      "psnr": 19.80014419555664,
+      "ssim": 0.9398396015167236
+    }
+  },
+  {
+    "formula": "Lu3AlN",
+    "axis": "isotropic",
+    "seed": 4112,
+    "peak_counts": [
+      14,
+      12,
+      13,
+      14,
+      13
+    ],
+    "crossfade": {
+      "psnr": 11.144394874572754,
+      "ssim": 0.519146203994751
+    },
+    "second_seed": {
+      "psnr": 19.80014419555664,
+      "ssim": 0.9398396015167236
+    }
+  }
+]
