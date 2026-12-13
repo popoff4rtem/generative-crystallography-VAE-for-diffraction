@@ -1,0 +1,140 @@
+{
+  "width": 320,
+  "parameters": 1726208,
+  "reconstruction": {
+    "n": 2035,
+    "psnr": 48.43249289949952,
+    "ssim": 0.9942831993103027
+  },
+  "nonempty": {
+    "n": 1846,
+    "psnr": 48.018667065575826,
+    "ssim": 0.9938777089118958
+  },
+  "latent": {
+    "rho": -0.023783895629151872,
+    "shuffle": 0.006432566301201686,
+    "neighbor_physical_distance_ratio": 0.9729899764060974,
+    "knn_components": 1,
+    "largest_component": 1.0,
+    "projected_w1": 0.06489780382379913,
+    "gaussian_floor": 0.042033703160153243,
+    "active_latent_dims": 320,
+    "posterior_mean_RMS": 0.03791639655217348,
+    "posterior_marginal_sd_median": 1.0452541548670098,
+    "effective_rank": 224.1066028838831,
+    "covariance_error": 0.7225577273733939,
+    "normal_reference": {
+      "effective_rank": 272.8971284038856,
+      "covariance_error": 0.4143544461688783
+    }
+  },
+  "old": {
+    "isotropic": {
+      "n": 120,
+      "psnr": 12.487737639476542,
+      "ssim": 0.629227053001523,
+      "precision": 0.20993227990970656,
+      "recall": 0.2294407894736842,
+      "matches": 279,
+      "mean_abs_d_A": 0.017041236909914187,
+      "structures": 40
+    },
+    "isotropic_nonempty": {
+      "n": 105,
+      "psnr": 11.911473345734462,
+      "ssim": 0.577326540010316,
+      "precision": 0.21024868123587037,
+      "recall": 0.22962962962962963,
+      "matches": 279,
+      "mean_abs_d_A": 0.017041236909914187,
+      "structures": 35
+    },
+    "a-only": {
+      "n": 120,
+      "psnr": 17.10849805648959,
+      "ssim": 0.8345198472340901,
+      "precision": 0.676500508646999,
+      "recall": 0.6095325389550871,
+      "matches": 665,
+      "mean_abs_d_A": 0.008016260405232135,
+      "structures": 40
+    },
+    "a-only_nonempty": {
+      "n": 96,
+      "psnr": 16.193865456415647,
+      "ssim": 0.7970427100857099,
+      "precision": 0.6796315250767656,
+      "recall": 0.6097337006427915,
+      "matches": 664,
+      "mean_abs_d_A": 0.00801929221095809,
+      "structures": 32
+    }
+  },
+  "fresh": {
+    "isotropic": {
+      "n": 240,
+      "psnr": 12.001028048596453,
+      "ssim": 0.5855190196384986,
+      "precision": 0.20993747943402435,
+      "recall": 0.2293314162473041,
+      "matches": 638,
+      "mean_abs_d_A": 0.017002691482675487,
+      "structures": 80
+    },
+    "isotropic_nonempty": {
+      "n": 210,
+      "psnr": 11.479023155139867,
+      "ssim": 0.5359454973822548,
+      "precision": 0.21148738379814078,
+      "recall": 0.23079710144927537,
+      "matches": 637,
+      "mean_abs_d_A": 0.016991686970697282,
+      "structures": 70
+    },
+    "a-only": {
+      "n": 240,
+      "psnr": 17.06019818451492,
+      "ssim": 0.8377497089405854,
+      "precision": 0.735812133072407,
+      "recall": 0.6582056892778994,
+      "matches": 1504,
+      "mean_abs_d_A": 0.007591764858745514,
+      "structures": 80
+    },
+    "a-only_nonempty": {
+      "n": 210,
+      "psnr": 16.570846047684682,
+      "ssim": 0.8177468399206798,
+      "precision": 0.736764705882353,
+      "recall": 0.6621145374449339,
+      "matches": 1503,
+      "mean_abs_d_A": 0.007596815933169164,
+      "structures": 70
+    }
+  },
+  "mno": {
+    "M1": {
+      "paired": 12,
+      "mae": 0.09354941050211589,
+      "increasing": 0
+    },
+    "M3": {
+      "paired": 12,
+      "mae": 0.0875461498896281,
+      "increasing": 0
+    }
+  },
+  "tracked": {
+    "M1": {
+      "paired": 12,
+      "mae": 0.09354941050211589,
+      "increasing": 0
+    },
+    "M3": {
+      "paired": 12,
+      "mae": 0.0875461498896281,
+      "increasing": 0
+    }
+  }
+}

@@ -1,0 +1,2 @@
+blend {} 0.5404874683845611 {'M1': {'paired': 12, 'mae': 0.0930491288503011, 'increasing': 0}, 'M3': {'paired': 12, 'mae': 0.08704588810602824, 'increasing': 0}}
+registration {} 0.906349714029403 {'M1': {'paired': 12, 'mae': 0.0015007654825846355, 'increasing': 4}, 'M3': {'paired': 12, 'mae': 0.001000523567199707, 'increasing': 4}}

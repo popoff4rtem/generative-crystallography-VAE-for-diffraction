@@ -1,0 +1,13 @@
+NVIDIA GeForce RTX 4070 2.4.0 11.8
+plain-320-s4072 1726208 parameters
+plain-320-s4072 1 val_mse 4.447340324986726e-05 train_aux 0.0 sec 0.3
+plain-320-s4072 20 val_mse 2.483097523509059e-05 train_aux 0.0 sec 6.0
+plain-320-s4072 40 val_mse 2.2681950213154778e-05 train_aux 0.0 sec 12.5
+plain-320-s4072 60 val_mse 2.102880534948781e-05 train_aux 0.0 sec 19.0
+plain-320-s4072 80 val_mse 1.9336510376888327e-05 train_aux 0.0 sec 25.4
+plain-640-s4072 2464128 parameters
+plain-640-s4072 1 val_mse 2.5501773052383214e-05 train_aux 0.0 sec 0.3
+plain-640-s4072 20 val_mse 9.300440979131963e-06 train_aux 0.0 sec 7.0
+plain-640-s4072 40 val_mse 9.943950317392591e-06 train_aux 0.0 sec 14.3
+plain-640-s4072 60 val_mse 1.0288922567269765e-05 train_aux 0.0 sec 20.8
+plain-640-s4072 80 val_mse 8.532677384209819e-06 train_aux 0.0 sec 27.3
