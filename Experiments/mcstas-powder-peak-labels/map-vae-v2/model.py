@@ -25,8 +25,9 @@ class DetectorBasis(nn.Module):
         return cls(w[:1],w[1:])
 
 class MapVAE(nn.Module):
-    def __init__(self):
+    def __init__(self,cell_dims=0):
         super().__init__()
+        self.cell_dims=cell_dims
         self.enc=nn.Sequential(nn.Linear(K,768),nn.LayerNorm(768),nn.SiLU(),nn.Linear(768,2*Z))
         self.dec=nn.Sequential(nn.Linear(Z,768),nn.LayerNorm(768),nn.SiLU(),nn.Linear(768,K))
         nn.init.normal_(self.enc[-1].weight,std=.003)
@@ -35,7 +36,8 @@ class MapVAE(nn.Module):
         nn.init.zeros_(self.dec[-1].bias)
     def posterior(self,normalized):
         delta,lv=self.enc(normalized).chunk(2,-1)
-        return normalized[:,:Z]+delta,(-5+lv).clamp(-12,3)
+        skip=F.pad(normalized[:,:Z-self.cell_dims],(0,self.cell_dims)) if self.cell_dims else normalized[:,:Z]
+        return skip+delta,(-5+lv).clamp(-12,3)
     def coefficients(self,z):
         return F.pad(z,(0,K-Z))+self.dec(z)
     def encode_image(self,image,basis,mean,sd):

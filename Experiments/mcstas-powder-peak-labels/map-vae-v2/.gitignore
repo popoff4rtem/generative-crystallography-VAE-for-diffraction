@@ -1,0 +1,4 @@
+__pycache__/
+*.part
+work/
+run/coeff.pt

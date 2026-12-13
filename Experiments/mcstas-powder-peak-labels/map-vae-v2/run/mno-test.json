@@ -1,0 +1,338 @@
+{
+  "reference": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0,
+      "increasing": 4,
+      "increasing_all_five": 4
+    }
+  },
+  "track_reference": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0,
+      "increasing": 4,
+      "increasing_all_five": 4
+    }
+  },
+  "static": {
+    "M1": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.10543054342269897,
+      "increasing": 0,
+      "increasing_all_five": 0
+    },
+    "M3": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.044273316860198975,
+      "increasing": 0,
+      "increasing_all_five": 0
+    }
+  },
+  "direct": {
+    "M1": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.004502356052398682,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.03526856750249863,
+      "increasing": 1,
+      "increasing_all_five": 1
+    }
+  },
+  "track_direct": {
+    "M1": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.004502356052398682,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.002626374363899231,
+      "increasing": 4,
+      "increasing_all_five": 4
+    }
+  },
+  "registration": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0015007654825846355,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.001000523567199707,
+      "increasing": 4,
+      "increasing_all_five": 4
+    }
+  },
+  "plain_reconstruction": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.001000523567199707,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0,
+      "increasing": 4,
+      "increasing_all_five": 4
+    }
+  },
+  "plain_one_map": {
+    "M1": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.004127144813537598,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.023637443780899048,
+      "increasing": 2,
+      "increasing_all_five": 2
+    }
+  },
+  "track_plain_one_map": {
+    "M1": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.004127144813537598,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.0015007853507995605,
+      "increasing": 4,
+      "increasing_all_five": 4
+    }
+  },
+  "plain_linear": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.09354941050211589,
+      "increasing": 0,
+      "increasing_all_five": 0
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0875461498896281,
+      "increasing": 0,
+      "increasing_all_five": 0
+    }
+  },
+  "track_plain_linear": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.09354941050211589,
+      "increasing": 0,
+      "increasing_all_five": 0
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0875461498896281,
+      "increasing": 0,
+      "increasing_all_five": 0
+    }
+  },
+  "metric_reconstruction": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.001000523567199707,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.001000523567199707,
+      "increasing": 4,
+      "increasing_all_five": 1
+    }
+  },
+  "metric_one_map": {
+    "M1": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.004502326250076294,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.024012640118598938,
+      "increasing": 2,
+      "increasing_all_five": 2
+    }
+  },
+  "metric_linear": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.09354941050211589,
+      "increasing": 0,
+      "increasing_all_five": 0
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0875461498896281,
+      "increasing": 0,
+      "increasing_all_five": 0
+    }
+  },
+  "path_reconstruction": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.001000523567199707,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0025013089179992676,
+      "increasing": 4,
+      "increasing_all_five": 2
+    }
+  },
+  "path_one_map": {
+    "M1": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.0037519633769989014,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.03526856750249863,
+      "increasing": 1,
+      "increasing_all_five": 1
+    }
+  },
+  "path_linear": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.09354941050211589,
+      "increasing": 0,
+      "increasing_all_five": 0
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.08704588810602824,
+      "increasing": 0,
+      "increasing_all_five": 0
+    }
+  },
+  "curved": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.001000523567199707,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.001000523567199707,
+      "increasing": 4,
+      "increasing_all_five": 2
+    }
+  },
+  "split_reconstruction": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.001500844955444336,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.0005002617835998535,
+      "increasing": 4,
+      "increasing_all_five": 4
+    }
+  },
+  "split_one_map": {
+    "M1": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.004127144813537598,
+      "increasing": 4,
+      "increasing_all_five": 4
+    },
+    "M3": {
+      "references": 16,
+      "paired": 16,
+      "mae": 0.024387836456298828,
+      "increasing": 2,
+      "increasing_all_five": 2
+    }
+  },
+  "split_linear": {
+    "M1": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.09404969215393066,
+      "increasing": 0,
+      "increasing_all_five": 0
+    },
+    "M3": {
+      "references": 12,
+      "paired": 12,
+      "mae": 0.08654560645421346,
+      "increasing": 0,
+      "increasing_all_five": 0
+    }
+  }
+}

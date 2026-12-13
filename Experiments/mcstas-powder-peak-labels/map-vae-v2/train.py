@@ -4,6 +4,7 @@ import io
 import json
 import os
 import time
+from functools import lru_cache
 from pathlib import Path
 import numpy as np
 import torch
@@ -66,11 +67,11 @@ def basis_cache(data,geom,out):
 def metric_loss(mu,y,active):
     z=mu[active];q=y[active]
     if len(z)<4:return mu.sum()*0
-    dz=torch.pdist(z)/np.sqrt(Z)
+    dz=torch.pdist(z)/np.sqrt(z.shape[1])
     dp=torch.pdist(q)/np.sqrt(q.shape[1])
     stress=F.smooth_l1_loss(dz,dp.clamp(max=4))
     # Explicitly order physical nearest and more distant neighbours of each anchor.
-    x=torch.cdist(z,z)/np.sqrt(Z)
+    x=torch.cdist(z,z)/np.sqrt(z.shape[1])
     d=torch.cdist(q,q)/np.sqrt(q.shape[1])
     d=d+torch.eye(len(z),device=z.device)*1e5
     near=d.argmin(1)
@@ -79,10 +80,15 @@ def metric_loss(mu,y,active):
     order=F.relu(.25*(d[i,far]-d[i,near]).clamp(0,3)+x[i,near]-x[i,far]).mean()
     return stress+.5*order
 
+@lru_cache(maxsize=16)
+def gaussian_quantiles(n, device):
+    # These are constants. Compute once per batch size, even on CUDA builds missing NVRTC's erfinv.
+    u = (torch.arange(n, dtype=torch.float64, device='cpu') + .5) / n
+    return (torch.erfinv(2*u-1)*np.sqrt(2)).to(device=device, dtype=torch.float32)
+
 def gaussian_loss(z,directions):
     pr=(z@directions).sort(0).values
-    u=(torch.arange(len(z),device=z.device)+.5)/len(z)
-    gaussian=torch.erfinv(2*u-1)*np.sqrt(2)
+    gaussian=gaussian_quantiles(len(z),z.device)
     return (pr-gaussian[:,None]).square().mean()
 
 def run(data,geom,out,mode,epochs):
@@ -93,7 +99,7 @@ def run(data,geom,out,mode,epochs):
     tr=np.flatnonzero(split=='train');va=np.flatnonzero(split=='validation')
     mean,sd=c[tr].mean(0),c[tr].std(0).clamp_min(.05)
     norm=(c-mean)/sd
-    model=MapVAE().cuda()
+    model=MapVAE(cell_dims=12 if mode=='split' else 0).cuda()
     opt=torch.optim.AdamW(model.parameters(),lr=.00065,weight_decay=.005)
     best=float('inf')
     for ep in range(1,epochs+1):
@@ -113,11 +119,14 @@ def run(data,geom,out,mode,epochs):
                     # Orthonormal native eigenimages give exactly the full-image squared loss before clipping.
                     mse=((pred-c[idx]).square().sum(1)/(512**2)+res[idx]).mean()
                     kl=.5*(mu.square()+lv.exp()-1-lv).mean()
-                    stress=metric_loss(mu,phys[idx],active[idx])
+                    coords=mu[:,-model.cell_dims:] if model.cell_dims else mu
+                    stress=metric_loss(coords,phys[idx],active[idx])
                     dirs=F.normalize(torch.randn(Z,32,device='cuda',generator=gen),dim=0)
                     sw=gaussian_loss(sample,dirs)
                     loss=100*mse+.003*kl+.012*sw
                     if mode=='metric':loss=loss+.14*stress
+                    if mode=='split':
+                        loss=loss+.04*stress+.035*sw
                     if training:
                         opt.zero_grad(set_to_none=True);loss.backward()
                         torch.nn.utils.clip_grad_norm_(model.parameters(),3);opt.step()
@@ -129,18 +138,19 @@ def run(data,geom,out,mode,epochs):
         with (out/(mode+'-history.jsonl')).open('a') as f:f.write(json.dumps(rec)+'\n')
         if score<best:
             best=score
-            tmp=out/(mode+'.part');torch.save(dict(model=model.state_dict(),mean=mean,sd=sd,epoch=ep),tmp);os.replace(tmp,out/(mode+'.pt'))
+            tmp=out/(mode+'.part');torch.save(dict(model=model.state_dict(),mean=mean,sd=sd,epoch=ep,cell_dims=model.cell_dims),tmp);os.replace(tmp,out/(mode+'.pt'))
         if ep==1 or ep%10==0:print(mode,rec,flush=True)
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--data',type=Path,required=True);p.add_argument('--geometry',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
     p.add_argument('--epochs',type=int,default=80)
+    p.add_argument('--split-only',action='store_true')
     args=p.parse_args();out=args.out.resolve();out.mkdir(exist_ok=True,parents=True)
     assert torch.cuda.is_available()
     print(torch.cuda.get_device_name(),flush=True)
     torch.set_float32_matmul_precision('highest')
     if not (out/'coeff.pt').exists():basis_cache(args.data,args.geometry,out)
-    for mode in ('plain','metric'):
+    for mode in (('split',) if args.split_only else ('plain','metric')):
         history=out/(mode+'-history.jsonl')
         if history.exists() and len(history.read_text().splitlines())==args.epochs and (out/(mode+'.pt')).exists():continue
         if history.exists():history.rename(out/(mode+str(time.time_ns())+'-interrupted.jsonl'))

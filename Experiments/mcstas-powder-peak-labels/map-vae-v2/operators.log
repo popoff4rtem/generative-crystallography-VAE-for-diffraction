@@ -1,0 +1,18 @@
+NVIDIA GeForce RTX 4070 3072 source maps
+strain -0.06
+strain -0.05
+strain -0.04
+strain -0.03
+strain -0.02
+strain -0.01
+strain 0.01
+strain 0.02
+strain 0.03
+strain 0.04
+strain 0.05
+strain 0.06
+validation fraction {'plain': 0.30000001192092896, 'metric': 0.30000001192092896, 'path': 0.30000001192092896, 'split': 0.30000001192092896}
+isotropic {'static': 0.6692, 'plain': 0.9169, 'metric': 0.8969, 'path': 0.8812, 'split': 0.9096, 'direct': 0.9197}
+isotropic_nonempty {'static': 0.6223, 'plain': 0.9056, 'metric': 0.8851, 'path': 0.8675, 'split': 0.9004, 'direct': 0.9086}
+a-only {'static': 0.8391, 'plain': 0.8698, 'metric': 0.8544, 'path': 0.8435, 'split': 0.8614, 'direct': 0.8712}
+a-only_nonempty {'static': 0.8016, 'plain': 0.8405, 'metric': 0.8254, 'path': 0.8121, 'split': 0.836, 'direct': 0.8418}

@@ -1,0 +1,454 @@
+{
+  "split": {
+    "epoch": 16,
+    "all": {
+      "n": 2035,
+      "psnr": 47.00313313704862,
+      "ssim": 0.9863898158073425
+    },
+    "nonempty": {
+      "n": 1846,
+      "psnr": 46.689602121126185,
+      "ssim": 0.9875508546829224
+    },
+    "empty": {
+      "n": 189,
+      "psnr": 52.70884831724864,
+      "ssim": 0.9750491976737976
+    },
+    "geometry_nonempty": {
+      "rho": -0.011180447547464771,
+      "shuffle": 0.007191178692868461,
+      "neighbor_physical_distance_ratio": 0.9462412595748901,
+      "knn_components": 1,
+      "largest_component": 1.0,
+      "projected_w1": 0.0949649730306932,
+      "gaussian_floor": 0.042033703160153243,
+      "active_latent_dims": 320,
+      "posterior_mean_RMS": 0.07731364901189842,
+      "posterior_marginal_sd_median": 1.0373303418844468
+    },
+    "geometry_all": {
+      "rho": -0.0028033385134071296,
+      "shuffle": -0.01922680752503781,
+      "neighbor_physical_distance_ratio": 0.9419782161712646,
+      "knn_components": 1,
+      "largest_component": 1.0,
+      "projected_w1": 0.09716928165978139,
+      "gaussian_floor": 0.042048011576755966,
+      "active_latent_dims": 320,
+      "posterior_mean_RMS": 0.07508596144665486,
+      "posterior_marginal_sd_median": 0.9883161453614004
+    },
+    "cell_block": {
+      "rho": 0.23299551802850157,
+      "shuffle": -0.0070949847687840585,
+      "neighbor_physical_distance_ratio": 0.8233759999275208,
+      "knn_components": 1,
+      "largest_component": 1.0,
+      "projected_w1": 0.2375125363624718,
+      "gaussian_floor": 0.0373243289215816,
+      "active_latent_dims": 12,
+      "posterior_mean_RMS": 0.056437492165073516,
+      "posterior_marginal_sd_median": 1.3106492643035632
+    },
+    "remaining_block": {
+      "rho": -0.021786044758305773,
+      "shuffle": 0.011370040204682698,
+      "neighbor_physical_distance_ratio": 0.9660858511924744,
+      "knn_components": 1,
+      "largest_component": 1.0,
+      "projected_w1": 0.08864254695864943,
+      "gaussian_floor": 0.04376738971912284,
+      "active_latent_dims": 308,
+      "posterior_mean_RMS": 0.07848502064569361,
+      "posterior_marginal_sd_median": 1.0356519545912248
+    },
+    "strain_series": [
+      {
+        "id": "mp-1006256",
+        "formula": "CeYTl2",
+        "axis": "a-only",
+        "seed": 4111,
+        "interpolation": {
+          "n": 3,
+          "psnr": 18.718629357789172,
+          "ssim": 0.8457114100456238
+        },
+        "pixel_crossfade": {
+          "n": 3,
+          "psnr": 18.691909455824337,
+          "ssim": 0.8519136309623718
+        },
+        "reconstruction": {
+          "n": 3,
+          "psnr": 48.533285685337795,
+          "ssim": 0.99066162109375
+        },
+        "repeat_noise": {
+          "n": 3,
+          "psnr": 23.25389165330867,
+          "ssim": 0.9701159596443176
+        },
+        "projected_fractions": [
+          0.0,
+          0.316524475812912,
+          0.5043370723724365,
+          0.7073681950569153,
+          1.0
+        ],
+        "max_transverse_fraction": 0.9464600086212158,
+        "factors": [
+          0.96,
+          0.98,
+          1.0,
+          1.02,
+          1.04
+        ],
+        "ref_peak_counts": [
+          12,
+          15,
+          16,
+          15,
+          12
+        ]
+      },
+      {
+        "id": "mp-1006256",
+        "formula": "CeYTl2",
+        "axis": "a-only",
+        "seed": 4112,
+        "interpolation": {
+          "n": 3,
+          "psnr": 19.577621029129226,
+          "ssim": 0.8538913726806641
+        },
+        "pixel_crossfade": {
+          "n": 3,
+          "psnr": 19.535719070272705,
+          "ssim": 0.8598074316978455
+        },
+        "reconstruction": {
+          "n": 3,
+          "psnr": 49.22872888024144,
+          "ssim": 0.9928129315376282
+        },
+        "repeat_noise": {
+          "n": 3,
+          "psnr": 23.25389165330867,
+          "ssim": 0.9701159596443176
+        },
+        "projected_fractions": [
+          0.0,
+          0.32963743805885315,
+          0.5793287754058838,
+          0.6515120267868042,
+          1.0
+        ],
+        "max_transverse_fraction": 0.8956674337387085,
+        "factors": [
+          0.96,
+          0.98,
+          1.0,
+          1.02,
+          1.04
+        ],
+        "ref_peak_counts": [
+          12,
+          15,
+          14,
+          14,
+          12
+        ]
+      },
+      {
+        "id": "mp-1006256",
+        "formula": "CeYTl2",
+        "axis": "isotropic",
+        "seed": 4111,
+        "interpolation": {
+          "n": 3,
+          "psnr": 11.00224800510655,
+          "ssim": 0.5027914643287659
+        },
+        "pixel_crossfade": {
+          "n": 3,
+          "psnr": 10.992320426719886,
+          "ssim": 0.5085396766662598
+        },
+        "reconstruction": {
+          "n": 3,
+          "psnr": 49.34008755918398,
+          "ssim": 0.9919825196266174
+        },
+        "repeat_noise": {
+          "n": 3,
+          "psnr": 23.888673857795094,
+          "ssim": 0.9769400954246521
+        },
+        "projected_fractions": [
+          0.0,
+          0.48761194944381714,
+          0.49190545082092285,
+          0.47542014718055725,
+          1.0000001192092896
+        ],
+        "max_transverse_fraction": 0.8981893062591553,
+        "factors": [
+          0.96,
+          0.98,
+          1.0,
+          1.02,
+          1.04
+        ],
+        "ref_peak_counts": [
+          15,
+          15,
+          16,
+          16,
+          17
+        ]
+      },
+      {
+        "id": "mp-1006256",
+        "formula": "CeYTl2",
+        "axis": "isotropic",
+        "seed": 4112,
+        "interpolation": {
+          "n": 3,
+          "psnr": 11.039072917389277,
+          "ssim": 0.5074235796928406
+        },
+        "pixel_crossfade": {
+          "n": 3,
+          "psnr": 11.027590561712948,
+          "ssim": 0.5149509906768799
+        },
+        "reconstruction": {
+          "n": 3,
+          "psnr": 49.38619151131463,
+          "ssim": 0.9931119084358215
+        },
+        "repeat_noise": {
+          "n": 3,
+          "psnr": 23.888673857795094,
+          "ssim": 0.9769400954246521
+        },
+        "projected_fractions": [
+          0.0,
+          0.29425057768821716,
+          0.3474232256412506,
+          0.31465011835098267,
+          1.0000001192092896
+        ],
+        "max_transverse_fraction": 0.8750406503677368,
+        "factors": [
+          0.96,
+          0.98,
+          1.0,
+          1.02,
+          1.04
+        ],
+        "ref_peak_counts": [
+          14,
+          15,
+          14,
+          16,
+          18
+        ]
+      },
+      {
+        "id": "mp-1017627",
+        "formula": "Lu3AlN",
+        "axis": "a-only",
+        "seed": 4111,
+        "interpolation": {
+          "n": 3,
+          "psnr": 18.79044904566747,
+          "ssim": 0.8193948864936829
+        },
+        "pixel_crossfade": {
+          "n": 3,
+          "psnr": 18.801800166901067,
+          "ssim": 0.824840784072876
+        },
+        "reconstruction": {
+          "n": 3,
+          "psnr": 50.52081685532235,
+          "ssim": 0.9903580546379089
+        },
+        "repeat_noise": {
+          "n": 3,
+          "psnr": 19.614215130957625,
+          "ssim": 0.9343159794807434
+        },
+        "projected_fractions": [
+          0.0,
+          0.1921958327293396,
+          0.4281931519508362,
+          0.5901255011558533,
+          1.0
+        ],
+        "max_transverse_fraction": 0.8201123476028442,
+        "factors": [
+          0.96,
+          0.98,
+          1.0,
+          1.02,
+          1.04
+        ],
+        "ref_peak_counts": [
+          10,
+          11,
+          14,
+          9,
+          11
+        ]
+      },
+      {
+        "id": "mp-1017627",
+        "formula": "Lu3AlN",
+        "axis": "a-only",
+        "seed": 4112,
+        "interpolation": {
+          "n": 3,
+          "psnr": 17.870609269995768,
+          "ssim": 0.8216864466667175
+        },
+        "pixel_crossfade": {
+          "n": 3,
+          "psnr": 17.863570075693133,
+          "ssim": 0.8274688720703125
+        },
+        "reconstruction": {
+          "n": 3,
+          "psnr": 50.41616819099421,
+          "ssim": 0.9918873906135559
+        },
+        "repeat_noise": {
+          "n": 3,
+          "psnr": 19.614215130957625,
+          "ssim": 0.9343159794807434
+        },
+        "projected_fractions": [
+          0.0,
+          0.23564372956752777,
+          0.4889039397239685,
+          0.6202979683876038,
+          1.0
+        ],
+        "max_transverse_fraction": 0.8516741991043091,
+        "factors": [
+          0.96,
+          0.98,
+          1.0,
+          1.02,
+          1.04
+        ],
+        "ref_peak_counts": [
+          9,
+          12,
+          13,
+          11,
+          10
+        ]
+      },
+      {
+        "id": "mp-1017627",
+        "formula": "Lu3AlN",
+        "axis": "isotropic",
+        "seed": 4111,
+        "interpolation": {
+          "n": 3,
+          "psnr": 11.13001016283401,
+          "ssim": 0.5201307535171509
+        },
+        "pixel_crossfade": {
+          "n": 3,
+          "psnr": 11.125856351203229,
+          "ssim": 0.5254070162773132
+        },
+        "reconstruction": {
+          "n": 3,
+          "psnr": 49.833145391166,
+          "ssim": 0.9915147423744202
+        },
+        "repeat_noise": {
+          "n": 3,
+          "psnr": 19.8001441451644,
+          "ssim": 0.9398395419120789
+        },
+        "projected_fractions": [
+          0.0,
+          0.43866047263145447,
+          0.505495548248291,
+          0.5237134099006653,
+          1.0000001192092896
+        ],
+        "max_transverse_fraction": 0.9776835441589355,
+        "factors": [
+          0.96,
+          0.98,
+          1.0,
+          1.02,
+          1.04
+        ],
+        "ref_peak_counts": [
+          11,
+          12,
+          14,
+          14,
+          12
+        ]
+      },
+      {
+        "id": "mp-1017627",
+        "formula": "Lu3AlN",
+        "axis": "isotropic",
+        "seed": 4112,
+        "interpolation": {
+          "n": 3,
+          "psnr": 11.145198788043416,
+          "ssim": 0.5145115852355957
+        },
+        "pixel_crossfade": {
+          "n": 3,
+          "psnr": 11.144394780664495,
+          "ssim": 0.519146203994751
+        },
+        "reconstruction": {
+          "n": 3,
+          "psnr": 49.360250466122295,
+          "ssim": 0.9907841086387634
+        },
+        "repeat_noise": {
+          "n": 3,
+          "psnr": 19.8001441451644,
+          "ssim": 0.9398395419120789
+        },
+        "projected_fractions": [
+          0.0,
+          0.5908588171005249,
+          0.6503612995147705,
+          0.738419771194458,
+          1.0
+        ],
+        "max_transverse_fraction": 0.8952458500862122,
+        "factors": [
+          0.96,
+          0.98,
+          1.0,
+          1.02,
+          1.04
+        ],
+        "ref_peak_counts": [
+          14,
+          12,
+          13,
+          14,
+          13
+        ]
+      }
+    ]
+  }
+}

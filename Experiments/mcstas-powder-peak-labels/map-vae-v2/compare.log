@@ -1,0 +1,2 @@
+isotropic {'blend': 0.6334, 'registration': 0.9069, 'plain': 0.6292, 'metric': 0.6159, 'path': 0.6097, 'reconstruction': 0.9634, 'curved': 0.8727, 'split': 0.6235, 'split_fixed': 0.8055, 'split_tail_only': 0.8054}
+a-only {'blend': 0.8387, 'registration': 0.8615, 'plain': 0.8345, 'metric': 0.8214, 'path': 0.8138, 'reconstruction': 0.9652, 'curved': 0.8316, 'split': 0.8271, 'split_fixed': 0.9052, 'split_tail_only': 0.9051}

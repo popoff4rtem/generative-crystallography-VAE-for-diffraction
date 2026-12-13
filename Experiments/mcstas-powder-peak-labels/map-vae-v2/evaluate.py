@@ -32,7 +32,7 @@ def summarize_latent(mu,lv,q,use):
     pairs=rng.integers(len(x),size=(12000,2));pairs=pairs[pairs[:,0]!=pairs[:,1]]
     dist=lambda t:np.linalg.norm(t[pairs[:,0]]-t[pairs[:,1]],axis=1)
     dx,dq=dist(x),dist(q)
-    near=NearestNeighbors(n_neighbors=11).fit(x).kneighbors(x,return_distance=False)[:,1:]
+    near=NearestNeighbors(n_neighbors=10).fit(x).kneighbors(return_distance=False)
     random=rng.integers(len(x),size=near.shape)
     near_ratio=np.linalg.norm(q[:,None]-q[near],axis=-1).mean()/np.linalg.norm(q[:,None]-q[random],axis=-1).mean()
     graph=kneighbors_graph(x,10)
@@ -83,6 +83,8 @@ def control_test(model,basis,mean,sd,path,mode,summary,art):
 def main():
     parser=argparse.ArgumentParser()
     for arg in ('data','geometry','out','control'):parser.add_argument('--'+arg,type=Path,required=True)
+    parser.add_argument('--path-only',action='store_true')
+    parser.add_argument('--split-only',action='store_true')
     opt=parser.parse_args();out=opt.out.resolve()
     keys,split,q,images=dataset(opt.data,opt.geometry)
     te=np.flatnonzero(split=='test')
@@ -91,9 +93,10 @@ def main():
     with np.load(opt.geometry) as f:cells=f['cells']
     from inspect import signature
     iterkw={'max_iter':700} if 'max_iter' in signature(TSNE).parameters else {'n_iter':700}
-    for mode in ('plain','metric'):
+    modes=('split',) if opt.split_only else (('path',) if opt.path_only else ('plain','metric'))
+    for mode in modes:
         snap=torch.load(io.BytesIO((out/(mode+'.pt')).read_bytes()),map_location='cuda',weights_only=True)
-        model=MapVAE().cuda().eval();model.load_state_dict(snap['model'])
+        model=MapVAE(snap.get('cell_dims',0)).cuda().eval();model.load_state_dict(snap['model'])
         mean,sd=snap['mean'],snap['sd']
         vals=[];mu_all=[];lv_all=[];active=[];examples=[]
         for i in range(0,len(te),8):
@@ -108,6 +111,9 @@ def main():
         active=np.array(active);y=q[te].cpu().numpy()
         metrics=dict(epoch=snap['epoch'],all=aggregate(v),nonempty=aggregate(v[active]),empty=aggregate(v[~active]),
                      geometry_nonempty=summarize_latent(mu,lv,y,active),geometry_all=summarize_latent(mu,lv,y,np.ones(len(mu),bool)))
+        if mode=='split':
+            metrics['cell_block']=summarize_latent(mu[:,-12:],lv[:,-12:],y,active)
+            metrics['remaining_block']=summarize_latent(mu[:,:-12],lv[:,:-12],y,active)
         sub=np.random.default_rng(8842).choice(np.flatnonzero(active),1000,replace=False)
         art[mode+'_tsne']=TSNE(n_components=2,perplexity=35,learning_rate='auto',init='pca',random_state=8842,**iterkw).fit_transform(mu[sub])
         art['tsne_cells']=cells[te[sub]]
@@ -117,7 +123,8 @@ def main():
         per[mode]=v
         control_test(model,basis,mean,sd,opt.control,mode,metrics,art)
         result[mode]=metrics;print(mode,metrics['all'],metrics['geometry_nonempty'],flush=True)
-    (out/'test.json').write_text(json.dumps(result,indent=2,allow_nan=False))
-    np.savez_compressed(out/'figures.npz',**art)
-    np.savez_compressed(out/'per-map.npz',keys=keys[te],active=active,**per)
+    prefix='split-' if opt.split_only else ('path-' if opt.path_only else '')
+    (out/(prefix+'test.json')).write_text(json.dumps(result,indent=2,allow_nan=False))
+    np.savez_compressed(out/(prefix+'figures.npz'),**art)
+    np.savez_compressed(out/(prefix+'per-map.npz'),keys=keys[te],active=active,**per)
 if __name__=='__main__':main()
