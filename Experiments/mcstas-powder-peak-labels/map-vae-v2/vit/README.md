@@ -1,5 +1,7 @@
 # Безусловный ViT VAE для карт 512 × 512
 
+**[Новый опыт с тремя токенами решётки и проверкой сдвига пиков](tokens/REPORT.md)**
+
 [Отчёт](REPORT.md) · [Реконструкции](figures/reconstruction.png) · [Карты при деформации](figures/motion.gif) · [t-SNE](figures/tsne.png) · [Изменение только a](figures/profile-a-only.png) · [Контроль MnO](figures/mno.png)
 
 В папке `run` лежат пять снимков ViT VAE и четыре отдельных модуля движения. Для вывода достаточно Python 3.12, NumPy и PyTorch с поддержкой `weights_only=True`. Для проверки можно использовать CPU. В архиве релиза сохранена нужная часть родительского каталога. Выполняйте команды из `map-vae-v2/vit`.
