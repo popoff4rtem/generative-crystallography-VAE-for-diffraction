@@ -1,0 +1,37 @@
+PyTorch warning: FlashAttention unavailable, SDPA fallback.
+  return torch._native_multi_head_attention(
+refined 562 71 paths, parameters 213076
+refined 0 val 0.577705
+refined 100 val 0.407733
+refined 200 val 0.327445
+refined 300 val 0.305552
+refined 400 val 0.292022
+refined 500 val 0.285735
+refined 600 val 0.278802
+refined 700 val 0.275162
+refined 800 val 0.272791
+refined 900 val 0.27119
+refined 1000 val 0.268882
+refined 1100 val 0.2682
+refined 1200 val 0.266702
+refined 1300 val 0.266462
+refined 1400 val 0.262928
+refined 1500 val 0.261647
+refined 1600 val 0.261587
+refined 1700 val 0.261032
+refined 1800 val 0.260255
+refined 1900 val 0.26016
+refined 2000 val 0.259522
+refined 2100 val 0.259173
+refined 2200 val 0.258433
+refined 2300 val 0.258902
+refined 2400 val 0.258424
+refined 2500 val 0.257486
+refined 2600 val 0.257912
+refined 2700 val 0.257046
+refined 2800 val 0.257633
+refined 2900 val 0.257419
+refined 3000 val 0.257617
+refined unchanged {'structures': 68, 'n': 272, 'psnr': 10.634114058353024, 'ssim': 0.570838197517921, 'precision': 0.18955696202531647, 'recall': 0.17961019490254873, 'matches': 599, 'mean_abs_d_A': 0.017257838197462946} {'M1': {'paired': 16, 'mae': 0.10543054342269897, 'increasing': 0}, 'M3': {'paired': 16, 'mae': 0.044273316860198975, 'increasing': 0}}
+refined learned {'structures': 68, 'n': 272, 'psnr': 16.194421307131417, 'ssim': 0.7432663480148596, 'precision': 0.9073856975381008, 'recall': 0.6962518740629685, 'matches': 2322, 'mean_abs_d_A': 0.008058509084297397} {'M1': {'paired': 16, 'mae': 0.007128804922103882, 'increasing': 4}, 'M3': {'paired': 16, 'mae': 0.004502356052398682, 'increasing': 4}}
+refined isotropic_warp {'structures': 68, 'n': 272, 'psnr': 17.926506936502214, 'ssim': 0.841661313219982, 'precision': 0.8801534036433365, 'recall': 0.8257871064467767, 'matches': 2754, 'mean_abs_d_A': 0.006245121868434122} {'M1': {'paired': 16, 'mae': 0.005627959966659546, 'increasing': 4}, 'M3': {'paired': 16, 'mae': 0.046524494886398315, 'increasing': 0}}

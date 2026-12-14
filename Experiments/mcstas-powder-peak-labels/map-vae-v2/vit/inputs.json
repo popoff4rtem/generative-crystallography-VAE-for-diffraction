@@ -1,0 +1,13 @@
+{
+  "files": {
+    "../geometry.npz": "3431d910c397b6c80e39bc2d78e5e417317666758955fac1753b91ed9fbd151b",
+    "../run/codec/shape-bank.npz": "1120b3694b3fdf9be3f5dbbb54d0c48207e463aaebaf6efada6932b3950c2cf4",
+    "../run/mno-controls.npz": "47290939ba3fc4e8752acc47d9fad3b957e8b504ac6a77adf4ab49f5c183b391",
+    "../capacity/fresh.npz": "1356131f6f921ee996abc85e33b1473a2fd958b7db5410b7d7f734ad6ebfe29b",
+    "novel.npz": "aff918b7ac609b8023dfbfab83743bf98664b8f9b224313681f9f5c7cc08a4b4",
+    "../run/train-series.npz": "c991dab7f3d49414a91f318cefc70f7ebf235140e0a93d329cc44a3a808c24a6",
+    "../run/validation-series.npz": "55a12c34542239b4d65fd0de762ec2952be64c8d68b02171a9030e73281b9174",
+    "../run/test-series.npz": "b68f2cc494d2ff33d36516c011367636649d171e3883df303510d0414a0730be"
+  },
+  "training_bank_sha256": "d03f3915d207c14164373b6851d1b3dea4c1b47445f9e33a079fcb728ca2a110"
+}

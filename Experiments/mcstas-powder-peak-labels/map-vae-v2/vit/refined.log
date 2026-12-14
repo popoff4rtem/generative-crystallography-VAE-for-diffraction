@@ -1,0 +1,12 @@
+GPU NVIDIA GeForce RTX 4070 2.4.0 11.8
+config {'img_size': (512, 512), 'patch_size': (16, 16), 'in_channels': 1, 'embed_dim': 128, 'depth': 3, 'num_heads': 2, 'mlp_ratio': 2.0, 'latent_channels': 4, 'dropout': 0.0} parameters 1255724
+PyTorch warning: FlashAttention unavailable, SDPA fallback.
+  attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+Shape test [2, 1, 512, 512] [2, 4, 32, 32] [2, 4, 32, 32] [2, 1, 512, 512]
+refined batch 1 MSE 0.005614965222775936 seconds 0.18
+refined batch 50 MSE 0.004323754459619522 seconds 1.35
+refined batch 200 MSE 0.004542302340269089 seconds 8.85
+refined 1 val PSNR 23.646 path 0.042173 train [0.004516, 0.004516, 2.197315, 0.0, 0.0, 0.0] sec 20.14
+refined 2 val PSNR 23.694 path 0.043489 train [0.004449, 0.004449, 2.197315, 0.0, 0.0, 0.0] sec 13.36
+refined 3 val PSNR 23.704 path 0.043166 train [0.00441, 0.00441, 2.197315, 0.0, 0.0, 0.0] sec 13.29
+refined 4 val PSNR 23.724 path 0.043329 train [0.00439, 0.00439, 2.197314, 0.0, 0.0, 0.0] sec 13.39

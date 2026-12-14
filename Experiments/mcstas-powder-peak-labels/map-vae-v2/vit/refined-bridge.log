@@ -1,0 +1,34 @@
+PyTorch warning: FlashAttention unavailable, SDPA fallback.
+  return torch._native_multi_head_attention(
+refined 562 71 paths, parameters 214372
+refined 0 val 0.39866
+refined 100 val 0.289385
+refined 200 val 0.265393
+refined 300 val 0.253463
+refined 400 val 0.244947
+refined 500 val 0.238221
+refined 600 val 0.235925
+refined 700 val 0.232134
+refined 800 val 0.230315
+refined 900 val 0.228244
+refined 1000 val 0.22832
+refined 1100 val 0.225265
+refined 1200 val 0.226286
+refined 1300 val 0.22496
+refined 1400 val 0.22427
+refined 1500 val 0.222517
+refined 1600 val 0.223016
+refined 1700 val 0.223352
+refined 1800 val 0.222307
+refined 1900 val 0.22186
+refined 2000 val 0.22243
+refined 2100 val 0.22124
+refined 2200 val 0.220796
+refined 2300 val 0.221305
+refined 2400 val 0.2208
+refined 2500 val 0.220415
+refined 2600 val 0.22008
+refined 2700 val 0.220168
+refined 2800 val 0.22009
+refined 2900 val 0.220168
+refined 3000 val 0.220375

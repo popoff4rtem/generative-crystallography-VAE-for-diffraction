@@ -1,0 +1,7 @@
+PyTorch warning: FlashAttention unavailable, SDPA fallback.
+  return torch._native_multi_head_attention(
+reconstruction {'n': 1846, 'psnr': 23.392429749460568, 'ssim': 0.9004149580634686, 'precision': 0.9931176217559623, 'recall': 0.9479903280259135, 'matches': 20779, 'mean_abs_d_A': 0.0046271078080230045}
+refined line
+refined {'structures': 68, 'n': 204, 'psnr': 12.31792192083152, 'ssim': 0.5520144972000637, 'precision': 0.2341188524590164, 'recall': 0.18360787464845318, 'matches': 457, 'mean_abs_d_A': 0.017142509083779164} {'M1': {'paired': 12, 'mae': 0.029015262921651203, 'increasing': 4}, 'M3': {'paired': 12, 'mae': 0.08704582850138347, 'increasing': 0}}
+refined-transport transport
+refined-transport {'structures': 68, 'n': 204, 'psnr': 18.107584050535966, 'ssim': 0.8306154117864721, 'precision': 0.915625, 'recall': 0.8240257131378064, 'matches': 2051, 'mean_abs_d_A': 0.006222683356948622} {'M1': {'paired': 12, 'mae': 0.005502939224243164, 'increasing': 4}, 'M3': {'paired': 12, 'mae': 0.004002094268798828, 'increasing': 0}}

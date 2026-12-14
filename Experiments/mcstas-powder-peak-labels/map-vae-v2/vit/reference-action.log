@@ -1,0 +1,37 @@
+PyTorch warning: FlashAttention unavailable, SDPA fallback.
+  return torch._native_multi_head_attention(
+reference 562 71 paths, parameters 213076
+reference 0 val 0.672239
+reference 100 val 0.425406
+reference 200 val 0.338457
+reference 300 val 0.315954
+reference 400 val 0.299864
+reference 500 val 0.291394
+reference 600 val 0.284724
+reference 700 val 0.282229
+reference 800 val 0.279439
+reference 900 val 0.277796
+reference 1000 val 0.27583
+reference 1100 val 0.272878
+reference 1200 val 0.271652
+reference 1300 val 0.270087
+reference 1400 val 0.269882
+reference 1500 val 0.268527
+reference 1600 val 0.268045
+reference 1700 val 0.267482
+reference 1800 val 0.267171
+reference 1900 val 0.266383
+reference 2000 val 0.265379
+reference 2100 val 0.264965
+reference 2200 val 0.264783
+reference 2300 val 0.264997
+reference 2400 val 0.265012
+reference 2500 val 0.263884
+reference 2600 val 0.264104
+reference 2700 val 0.263992
+reference 2800 val 0.26388
+reference 2900 val 0.263922
+reference 3000 val 0.263684
+reference unchanged {'structures': 68, 'n': 272, 'psnr': 10.622372511628315, 'ssim': 0.5810457167270429, 'precision': 0.189873417721519, 'recall': 0.17991004497751126, 'matches': 600, 'mean_abs_d_A': 0.01734913796186447} {'M1': {'paired': 16, 'mae': 0.10543054342269897, 'increasing': 0}, 'M3': {'paired': 16, 'mae': 0.044273316860198975, 'increasing': 0}}
+reference learned {'structures': 68, 'n': 272, 'psnr': 15.989828970520117, 'ssim': 0.7729758181992699, 'precision': 0.9101516919486581, 'recall': 0.7016491754122939, 'matches': 2340, 'mean_abs_d_A': 0.007704060250877315} {'M1': {'paired': 16, 'mae': 0.008629530668258667, 'increasing': 4}, 'M3': {'paired': 16, 'mae': 0.0037519633769989014, 'increasing': 4}}
+reference isotropic_warp {'structures': 68, 'n': 272, 'psnr': 17.975826167997177, 'ssim': 0.8553699991282295, 'precision': 0.8792224346717654, 'recall': 0.8272863568215892, 'matches': 2759, 'mean_abs_d_A': 0.0061489469808873685} {'M1': {'paired': 16, 'mae': 0.005252748727798462, 'increasing': 4}, 'M3': {'paired': 16, 'mae': 0.046149298548698425, 'increasing': 0}}

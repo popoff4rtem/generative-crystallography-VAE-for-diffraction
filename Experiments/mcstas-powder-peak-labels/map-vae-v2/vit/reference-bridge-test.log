@@ -1,0 +1,4 @@
+reference-bridge bridge
+PyTorch warning: FlashAttention unavailable, SDPA fallback.
+  return torch._native_multi_head_attention(
+reference-bridge {'structures': 68, 'n': 204, 'psnr': 16.299055934802453, 'ssim': 0.7852652572533664, 'precision': 0.9352972119936875, 'recall': 0.7143431096826035, 'matches': 1778, 'mean_abs_d_A': 0.0075157712495501315} {'M1': {'paired': 12, 'mae': 0.013006846110026041, 'increasing': 4}, 'M3': {'paired': 12, 'mae': 0.006003141403198242, 'increasing': 0}}

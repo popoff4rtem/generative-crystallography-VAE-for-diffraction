@@ -1,0 +1,8 @@
+NVIDIA GeForce RTX 4070 2.4.0 11.8
+PyTorch warning: FlashAttention unavailable, SDPA fallback.
+  attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+128 2 2 32 ms 30.36 seconds per epoch 15.14 peak MB 825 loss 0.10746018588542938
+128 3 2 32 ms 39.49 seconds per epoch 19.69 peak MB 1082 loss 0.10017193108797073
+192 3 3 32 ms 63.61 seconds per epoch 31.72 peak MB 1502 loss 0.11253869533538818
+96 2 3 32 ms 25.68 seconds per epoch 12.8 peak MB 682 loss 0.1031360924243927
+128 2 2 64 ms 57.81 seconds per epoch 14.41 peak MB 1620 loss 0.10274557769298553

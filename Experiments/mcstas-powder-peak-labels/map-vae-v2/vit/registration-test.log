@@ -1,0 +1,4 @@
+registration registration
+registration {'structures': 68, 'n': 204, 'psnr': 19.82925128488674, 'ssim': 0.9134795732942282, 'precision': 0.8625801282051282, 'recall': 0.8650060265166734, 'matches': 2153, 'mean_abs_d_A': 0.004854392794969189} {'M1': {'paired': 12, 'mae': 0.0015007654825846355, 'increasing': 4}, 'M3': {'paired': 12, 'mae': 0.001000523567199707, 'increasing': 4}}
+blend blend
+blend {'structures': 68, 'n': 204, 'psnr': 11.652754394479212, 'ssim': 0.5648051818065783, 'precision': 0.20744488615829418, 'recall': 0.23061470470068302, 'matches': 574, 'mean_abs_d_A': 0.017256476530214636} {'M1': {'paired': 12, 'mae': 0.0930491288503011, 'increasing': 0}, 'M3': {'paired': 12, 'mae': 0.08704588810602824, 'increasing': 0}}

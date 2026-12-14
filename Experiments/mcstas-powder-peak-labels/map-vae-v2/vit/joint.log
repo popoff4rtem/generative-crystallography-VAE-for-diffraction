@@ -1,0 +1,24 @@
+GPU NVIDIA GeForce RTX 4070 2.4.0 11.8
+config {'img_size': (512, 512), 'patch_size': (16, 16), 'in_channels': 1, 'embed_dim': 128, 'depth': 3, 'num_heads': 2, 'mlp_ratio': 2.0, 'latent_channels': 4, 'dropout': 0.0} parameters 1255724
+PyTorch warning: FlashAttention unavailable, SDPA fallback.
+  attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+Shape test [2, 1, 512, 512] [2, 4, 32, 32] [2, 4, 32, 32] [2, 1, 512, 512]
+joint batch 1 MSE 0.43530863523483276 seconds 0.37
+joint batch 50 MSE 0.06446856260299683 seconds 2.34
+joint batch 200 MSE 0.028926989063620567 seconds 8.38
+joint 1 val PSNR 17.338 path 0.043495 train [0.039221, 0.03878, 2.624373, 0.679613, 0.0, 0.0] sec 22.02
+joint 2 val PSNR 19.615 path 0.043906 train [0.015282, 0.014719, 2.655104, 0.284485, 0.0, 0.0] sec 21.66
+joint 3 val PSNR 20.83 path 0.044984 train [0.010441, 0.009884, 2.661318, 0.258147, 0.0, 0.0] sec 23.19
+joint 4 val PSNR 21.429 path 0.046317 train [0.008634, 0.008086, 2.627997, 0.250035, 0.0, 0.0] sec 22.53
+joint 5 val PSNR 21.85 path 0.047508 train [0.00762, 0.007092, 2.533079, 0.241794, 0.0, 0.0] sec 21.48
+joint 6 val PSNR 22.31 path 0.048301 train [0.006944, 0.006441, 2.407417, 0.234053, 0.0, 0.0] sec 21.49
+joint 7 val PSNR 22.506 path 0.047796 train [0.006469, 0.005987, 2.281782, 0.236582, 0.0, 0.0] sec 21.48
+joint 8 val PSNR 22.708 path 0.049199 train [0.006132, 0.005667, 2.180129, 0.2397, 0.0, 0.0] sec 21.52
+joint 9 val PSNR 22.75 path 0.04854 train [0.005878, 0.005426, 2.114408, 0.237925, 0.0, 0.0] sec 21.51
+joint 10 val PSNR 22.921 path 0.048901 train [0.005687, 0.005242, 2.07688, 0.238139, 0.0, 0.0] sec 21.58
+joint 11 val PSNR 22.976 path 0.049664 train [0.005514, 0.005074, 2.053274, 0.233933, 0.0, 0.0] sec 21.52
+joint 12 val PSNR 22.972 path 0.048211 train [0.005383, 0.004946, 2.036516, 0.232669, 0.0, 0.0] sec 26.19
+joint 13 val PSNR 23.158 path 0.04975 train [0.005279, 0.004843, 2.028576, 0.235359, 0.0, 0.0] sec 29.38
+joint 14 val PSNR 23.054 path 0.049498 train [0.005185, 0.004752, 2.020192, 0.231382, 0.0, 0.0] sec 29.31
+joint 15 val PSNR 23.184 path 0.049277 train [0.00511, 0.004678, 2.016227, 0.230265, 0.0, 0.0] sec 29.51
+joint 16 val PSNR 23.155 path 0.048872 train [0.005065, 0.004634, 2.012606, 0.231875, 0.0, 0.0] sec 24.34
